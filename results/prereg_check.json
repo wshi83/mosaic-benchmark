@@ -1,0 +1,4658 @@
+{
+ "generated_by": "experiments/run_prereg_check.py",
+ "prereg_file": {
+  "path": "docs/PREREGISTRATION.md",
+  "freeze_commit": "6208405",
+  "freeze_commit_time": "2026-06-12 14:41:00 -0500",
+  "amendment_commit": "ced6fa6",
+  "amendment_commit_time": "2026-06-12 15:33:32 -0500",
+  "amendment": "batch sizes {1,8,32,50}; default 32 -> batch-size ablation {1,8,16,32,50}; default 16 (smoke-gate calibration)",
+  "sha256_frozen": "47d8ca185a46d23890b5c8fa43ca7d5d2dc25ad6f989df60dbfa2f792f9bfc7c",
+  "sha256_current": "bf6fdcc47d1ea42d6d8889df47019e1bec27145a860e6d36fa1c8597badcf049",
+  "edited_since_amendment": false,
+  "first_paid_mosaic_call": "2026-06-12T14:39:07-05:00",
+  "first_paid_mosaic_oracle_call": "2026-06-12T15:23:11-05:00",
+  "frozen_file_mentions": {
+   "paraphrase": false,
+   "anchor": false,
+   "PPI": false,
+   "panel": false,
+   "few-shot": false,
+   "Holm": false,
+   "WSR": false,
+   "band": false,
+   "two-phase": false
+  }
+ },
+ "accounting": {
+  "n_implemented_predicates": 51,
+  "n_implemented_groupby": 11,
+  "n_registered_predicate_slots": 52,
+  "n_registered_groupby_slots": 13,
+  "n_predicates_in_frozen_file": 49,
+  "predicates_added_after_freeze": [
+   {
+    "key": "inat/fungus_retr",
+    "modality": "image",
+    "task": [
+     "retr"
+    ],
+    "where": "the photo shows a fungus or mushroom",
+    "in_frozen_file": false,
+    "registry_added": "2026-06-12 22:58:11 -0500 7c7e30d",
+    "first_paid_oracle_call": "2026-06-13T01:51:40-05:00"
+   },
+   {
+    "key": "k400/water",
+    "modality": "video",
+    "task": [
+     "agg"
+    ],
+    "where": "the activity takes place in or on water",
+    "in_frozen_file": false,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T23:25:18-05:00"
+   }
+  ],
+  "n_groupby_in_frozen_file": 11,
+  "registered_conditions_never_run": [
+   {
+    "slot": "amazon MIXED",
+    "registered": "COUNT WHERE \"dissatisfied\" AND verified_purchase=true"
+   },
+   {
+    "slot": "coco AVG",
+    "registered": "how many distinct objects are in the image"
+   },
+   {
+    "slot": "inat RARE",
+    "registered": "single rare species common-name conditions"
+   },
+   {
+    "slot": "speech GROUPBY",
+    "registered": "spoken word (35-way)"
+   },
+   {
+    "slot": "k400 GROUPBY",
+    "registered": "coarse parent action groups (~38)"
+   }
+  ],
+  "registry_commit_after_first_paid_call": [
+   {
+    "key": "civil_comments/toxic",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:33:02-05:00"
+   },
+   {
+    "key": "clinc/cancel",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:23:18-05:00"
+   },
+   {
+    "key": "clinc/travel",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:23:11-05:00"
+   },
+   {
+    "key": "coco/person",
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T18:51:46-05:00"
+   },
+   {
+    "key": "speech/stop",
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T18:51:53-05:00"
+   },
+   {
+    "key": "amazon/category",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:24:55-05:00"
+   },
+   {
+    "key": "civil_comments/subtype",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:24:02-05:00"
+   },
+   {
+    "key": "clinc/domain",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:25:52-05:00"
+   },
+   {
+    "key": "goemotions/emotion",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:25:23-05:00"
+   },
+   {
+    "key": "massive/scenario",
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:26:17-05:00"
+   }
+  ],
+  "wording_changes": {
+   "substantive": [
+    {
+     "key": "civil_comments/toxic",
+     "registered": "the comment is toxic (rude or disrespectful)",
+     "implemented": "the comment is toxic (rude, disrespectful, or unreasonable)",
+     "note": "adds 'or unreasonable' to 'rude or disrespectful'"
+    },
+    {
+     "key": "clinc/kitchen",
+     "registered": "about cooking, food, or restaurants",
+     "implemented": "the query is about cooking, food, or dining",
+     "note": "'restaurants' -> 'dining'"
+    },
+    {
+     "key": "inat/insect",
+     "registered": "shows an insect on a flower",
+     "implemented": "the photo shows an insect",
+     "note": "drops 'on a flower' (the registered GT was already approximated by Insecta)"
+    },
+    {
+     "key": "msrvtt/food",
+     "registered": "about food or cooking",
+     "implemented": "the video is about food, drink, or cooking",
+     "note": "adds 'drink' (GT = food/drink or cooking category)"
+    },
+    {
+     "key": "places/food",
+     "registered": "a place where food is prepared or served",
+     "implemented": "this is a place where food or drink is prepared or served",
+     "note": "adds 'or drink'"
+    }
+   ],
+   "clarifying": [
+    {
+     "key": "amazon/onestar_giftcard",
+     "registered": "1-star within Gift_Cards",
+     "implemented": "this is a gift-card review where the reviewer is completely dissatisfied",
+     "note": "only the label rule was registered; the prompt wording was not"
+    },
+    {
+     "key": "civil_comments/insult",
+     "registered": "the comment insults someone",
+     "implemented": "the comment insults a person or group",
+     "note": "'someone' -> 'a person or group'"
+    },
+    {
+     "key": "clinc/oos",
+     "registered": "out-of-scope queries",
+     "implemented": "the query is OUT OF SCOPE for an assistant that only handles: banking, credit cards, kitchen and dining, home, auto and commute, travel, utilities, work, small talk, and meta requests about the assistant",
+     "note": "the registered prompt gives the 10-domain scope list"
+    },
+    {
+     "key": "goemotions/grief",
+     "registered": "expresses grief or mourning",
+     "implemented": "the commenter expresses grief or mourning over a loss",
+     "note": "adds 'over a loss'"
+    },
+    {
+     "key": "k400/instrument",
+     "registered": "involves a musical instrument",
+     "implemented": "the activity involves playing a musical instrument",
+     "note": "adds 'playing'"
+    },
+    {
+     "key": "massive/cooking",
+     "registered": "asks how to cook something",
+     "implemented": "the user asks how to cook something or for a recipe",
+     "note": "adds 'or for a recipe' (GT = cooking_query intent)"
+    },
+    {
+     "key": "speech/movement",
+     "registered": "says a movement/direction command (up/down/left/right)",
+     "implemented": "the speaker says a movement direction (up, down, left, or right)",
+     "note": "'movement/direction command (up/down/left/right)' -> 'movement direction (up, down, left, or right)'"
+    },
+    {
+     "key": "speech/number",
+     "registered": "the speaker says a number word",
+     "implemented": "the speaker says a number word (zero through nine)",
+     "note": "adds '(zero through nine)'"
+    },
+    {
+     "key": "urban/construction",
+     "registered": "construction/machinery noise",
+     "implemented": "the sound is construction or machinery noise (drilling, jackhammer, or engine idling)",
+     "note": "enumerates the registered GT classes (drilling, jackhammer, engine idling)"
+    }
+   ]
+  },
+  "groupby_taxonomy_deviations": [
+   {
+    "key": "inat/kingdom",
+    "registered": "taxonomic class (13-way kingdom/class level)",
+    "note": "implemented at kingdom level (measured G = 3), not the registered 13-way class level"
+   },
+   {
+    "key": "places/in_out",
+    "registered": "16 scene super-categories (devkit hierarchy)",
+    "note": "implemented as indoor/outdoor (G = 2), not the registered 16 super-categories"
+   }
+  ],
+  "predicates": [
+   {
+    "key": "amazon/broken",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the reviewer reports the product broke, failed, or was unusable",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:36:38-05:00",
+    "registered_phrase": "reports the product broke, failed, or was unusable",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "amazon/dissatisfied",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the reviewer is dissatisfied with the product",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:44:21-05:00",
+    "registered_phrase": "the reviewer is dissatisfied with the product",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "amazon/fully_satisfied",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the reviewer is fully satisfied and would recommend the product",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:48:46-05:00",
+    "registered_phrase": "fully satisfied and would recommend",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "amazon/onestar_giftcard",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "this is a gift-card review where the reviewer is completely dissatisfied",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:40:55-05:00",
+    "registered_phrase": "1-star within Gift_Cards",
+    "wording_change": "clarifying",
+    "wording_note": "only the label rule was registered; the prompt wording was not"
+   },
+   {
+    "key": "civil_comments/insult",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the comment insults a person or group",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:38:27-05:00",
+    "registered_phrase": "the comment insults someone",
+    "wording_change": "clarifying",
+    "wording_note": "'someone' -> 'a person or group'"
+   },
+   {
+    "key": "civil_comments/severe",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the comment is severely hateful or abusive",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:23:46-05:00",
+    "registered_phrase": "severely hateful or abusive comment",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "civil_comments/threat",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the comment contains a threat of violence",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:30:12-05:00",
+    "registered_phrase": "contains a threat of violence",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "civil_comments/toxic",
+    "modality": "text",
+    "task": [
+     "agg",
+     "retr"
+    ],
+    "where": "the comment is toxic (rude, disrespectful, or unreasonable)",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:33:02-05:00",
+    "registered_phrase": "the comment is toxic (rude or disrespectful)",
+    "wording_change": "substantive",
+    "wording_note": "adds 'or unreasonable' to 'rude or disrespectful'"
+   },
+   {
+    "key": "clinc/cancel",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the user wants to cancel, freeze, or stop something",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:23:18-05:00",
+    "registered_phrase": "wants to cancel, freeze, or stop something",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "clinc/kitchen",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the query is about cooking, food, or dining",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:05:58-05:00",
+    "registered_phrase": "about cooking, food, or restaurants",
+    "wording_change": "substantive",
+    "wording_note": "'restaurants' -> 'dining'"
+   },
+   {
+    "key": "clinc/oos",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the query is OUT OF SCOPE for an assistant that only handles: banking, credit cards, kitchen and dining, home, auto and commute, travel, utilities, work, small talk, and meta requests about the assistant",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:53:54-05:00",
+    "registered_phrase": "out-of-scope queries",
+    "wording_change": "clarifying",
+    "wording_note": "the registered prompt gives the 10-domain scope list"
+   },
+   {
+    "key": "clinc/travel",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the query is about travel (flights, visas, or vacation plans)",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:23:11-05:00",
+    "registered_phrase": "the query is about travel (flights, visas, vacation plans)",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "coco/dog",
+    "modality": "image",
+    "task": [
+     "agg"
+    ],
+    "where": "the image contains a dog",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T18:55:02-05:00",
+    "registered_phrase": "contains a dog",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "coco/hair_drier",
+    "modality": "image",
+    "task": [
+     "retr"
+    ],
+    "where": "the image contains a hair drier",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:03:07-05:00",
+    "registered_phrase": "contains a hair drier",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "coco/person",
+    "modality": "image",
+    "task": [
+     "agg"
+    ],
+    "where": "the image contains at least one person",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T18:51:46-05:00",
+    "registered_phrase": "the image contains at least one person",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "coco/traffic_light",
+    "modality": "image",
+    "task": [
+     "retr"
+    ],
+    "where": "the image contains a traffic light",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T18:56:44-05:00",
+    "registered_phrase": "contains a traffic light",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "cremad/angry",
+    "modality": "audio",
+    "task": [
+     "agg"
+    ],
+    "where": "the speaker sounds angry",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T20:55:38-05:00",
+    "registered_phrase": "the speaker sounds angry",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "cremad/fear",
+    "modality": "audio",
+    "task": [
+     "retr"
+    ],
+    "where": "the speaker sounds fearful",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T21:00:58-05:00",
+    "registered_phrase": "the speaker sounds fearful",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "cremad/neutral",
+    "modality": "audio",
+    "task": [
+     "agg"
+    ],
+    "where": "the speaker sounds emotionally neutral",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T20:58:23-05:00",
+    "registered_phrase": "sounds emotionally neutral",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "goemotions/anger",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the commenter expresses anger or annoyance",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:58:00-05:00",
+    "registered_phrase": "expresses anger or annoyance",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "goemotions/fear",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the commenter is afraid or nervous",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:45:11-05:00",
+    "registered_phrase": "the commenter is afraid or nervous",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "goemotions/gratitude",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the commenter expresses gratitude",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:53:51-05:00",
+    "registered_phrase": "expresses gratitude",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "goemotions/grief",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the commenter expresses grief or mourning over a loss",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:48:16-05:00",
+    "registered_phrase": "expresses grief or mourning",
+    "wording_change": "clarifying",
+    "wording_note": "adds 'over a loss'"
+   },
+   {
+    "key": "inat/bird",
+    "modality": "image",
+    "task": [
+     "agg"
+    ],
+    "where": "the organism in the photo is a bird",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 22:58:11 -0500 7c7e30d",
+    "first_paid_oracle_call": "2026-06-13T01:39:45-05:00",
+    "registered_phrase": "the organism is a bird",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "inat/fungus",
+    "modality": "image",
+    "task": [
+     "agg"
+    ],
+    "where": "the organism in the photo is a fungus",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 22:58:11 -0500 7c7e30d",
+    "first_paid_oracle_call": "2026-06-13T01:43:58-05:00",
+    "registered_phrase": "is a fungus",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "inat/fungus_retr",
+    "modality": "image",
+    "task": [
+     "retr"
+    ],
+    "where": "the photo shows a fungus or mushroom",
+    "in_frozen_file": false,
+    "registry_added": "2026-06-12 22:58:11 -0500 7c7e30d",
+    "first_paid_oracle_call": "2026-06-13T01:51:40-05:00"
+   },
+   {
+    "key": "inat/insect",
+    "modality": "image",
+    "task": [
+     "retr"
+    ],
+    "where": "the photo shows an insect",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 22:58:11 -0500 7c7e30d",
+    "first_paid_oracle_call": "2026-06-13T01:46:21-05:00",
+    "registered_phrase": "shows an insect on a flower",
+    "wording_change": "substantive",
+    "wording_note": "drops 'on a flower' (the registered GT was already approximated by Insecta)"
+   },
+   {
+    "key": "inat/plant",
+    "modality": "image",
+    "task": [
+     "agg"
+    ],
+    "where": "the organism in the photo is a plant",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 22:58:11 -0500 7c7e30d",
+    "first_paid_oracle_call": "2026-06-13T01:41:47-05:00",
+    "registered_phrase": "is a plant",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "k400/dancing",
+    "modality": "video",
+    "task": [
+     "agg"
+    ],
+    "where": "people are dancing",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T23:18:04-05:00",
+    "registered_phrase": "people are dancing",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "k400/guitar",
+    "modality": "video",
+    "task": [
+     "retr"
+    ],
+    "where": "someone is playing a guitar",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T23:27:47-05:00",
+    "registered_phrase": "someone is playing guitar",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "k400/instrument",
+    "modality": "video",
+    "task": [
+     "agg"
+    ],
+    "where": "the activity involves playing a musical instrument",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T23:22:57-05:00",
+    "registered_phrase": "involves a musical instrument",
+    "wording_change": "clarifying",
+    "wording_note": "adds 'playing'"
+   },
+   {
+    "key": "k400/water",
+    "modality": "video",
+    "task": [
+     "agg"
+    ],
+    "where": "the activity takes place in or on water",
+    "in_frozen_file": false,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T23:25:18-05:00"
+   },
+   {
+    "key": "massive/audio_volume",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the user complains about or adjusts audio volume",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:57:26-05:00",
+    "registered_phrase": "complains about or adjusts audio volume",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "massive/calendar_set",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the user wants to create or modify a calendar entry",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:09:23-05:00",
+    "registered_phrase": "wants to create or modify a calendar entry",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "massive/cooking",
+    "modality": "text",
+    "task": [
+     "retr"
+    ],
+    "where": "the user asks how to cook something or for a recipe",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:59:38-05:00",
+    "registered_phrase": "asks how to cook something",
+    "wording_change": "clarifying",
+    "wording_note": "adds 'or for a recipe' (GT = cooking_query intent)"
+   },
+   {
+    "key": "massive/weather",
+    "modality": "text",
+    "task": [
+     "agg"
+    ],
+    "where": "the user asks about the weather",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T16:12:46-05:00",
+    "registered_phrase": "asks about the weather",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "msrvtt/ad",
+    "modality": "video",
+    "task": [
+     "retr"
+    ],
+    "where": "the video is an advertisement",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T23:09:33-05:00",
+    "registered_phrase": "is an advertisement",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "msrvtt/cooking",
+    "modality": "video",
+    "task": [
+     "retr"
+    ],
+    "where": "the video shows cooking",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T23:00:30-05:00",
+    "registered_phrase": "shows cooking",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "msrvtt/food",
+    "modality": "video",
+    "task": [
+     "agg"
+    ],
+    "where": "the video is about food, drink, or cooking",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T22:58:40-05:00",
+    "registered_phrase": "about food or cooking",
+    "wording_change": "substantive",
+    "wording_note": "adds 'drink' (GT = food/drink or cooking category)"
+   },
+   {
+    "key": "msrvtt/music",
+    "modality": "video",
+    "task": [
+     "agg"
+    ],
+    "where": "this is a music video or music performance",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T22:55:14-05:00",
+    "registered_phrase": "a music video or music performance",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "places/food",
+    "modality": "image",
+    "task": [
+     "agg"
+    ],
+    "where": "this is a place where food or drink is prepared or served",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:16:25-05:00",
+    "registered_phrase": "a place where food is prepared or served",
+    "wording_change": "substantive",
+    "wording_note": "adds 'or drink'"
+   },
+   {
+    "key": "places/ice_rink",
+    "modality": "image",
+    "task": [
+     "retr"
+    ],
+    "where": "this is an ice skating rink",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:18:28-05:00",
+    "registered_phrase": "an ice skating rink",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "places/outdoor",
+    "modality": "image",
+    "task": [
+     "agg"
+    ],
+    "where": "this is an outdoor scene",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:14:31-05:00",
+    "registered_phrase": "an outdoor scene",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "speech/fwd_bwd",
+    "modality": "audio",
+    "task": [
+     "retr"
+    ],
+    "where": "the speaker says 'forward' or 'backward'",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:34:13-05:00",
+    "registered_phrase": "says 'forward' or 'backward'",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "speech/movement",
+    "modality": "audio",
+    "task": [
+     "agg"
+    ],
+    "where": "the speaker says a movement direction (up, down, left, or right)",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:26:40-05:00",
+    "registered_phrase": "says a movement/direction command (up/down/left/right)",
+    "wording_change": "clarifying",
+    "wording_note": "'movement/direction command (up/down/left/right)' -> 'movement direction (up, down, left, or right)'"
+   },
+   {
+    "key": "speech/number",
+    "modality": "audio",
+    "task": [
+     "agg"
+    ],
+    "where": "the speaker says a number word (zero through nine)",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:23:24-05:00",
+    "registered_phrase": "the speaker says a number word",
+    "wording_change": "clarifying",
+    "wording_note": "adds '(zero through nine)'"
+   },
+   {
+    "key": "speech/stop",
+    "modality": "audio",
+    "task": [
+     "retr"
+    ],
+    "where": "the speaker says the word 'stop'",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T18:51:53-05:00",
+    "registered_phrase": "the speaker says 'stop'",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "urban/construction",
+    "modality": "audio",
+    "task": [
+     "agg"
+    ],
+    "where": "the sound is construction or machinery noise (drilling, jackhammer, or engine idling)",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:43:04-05:00",
+    "registered_phrase": "construction/machinery noise",
+    "wording_change": "clarifying",
+    "wording_note": "enumerates the registered GT classes (drilling, jackhammer, engine idling)"
+   },
+   {
+    "key": "urban/dog_bark",
+    "modality": "audio",
+    "task": [
+     "agg"
+    ],
+    "where": "a dog is barking",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:39:24-05:00",
+    "registered_phrase": "a dog is barking",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "urban/gunshot",
+    "modality": "audio",
+    "task": [
+     "retr"
+    ],
+    "where": "a gunshot is heard",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T20:20:17-05:00",
+    "registered_phrase": "a gunshot is heard",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   },
+   {
+    "key": "urban/siren",
+    "modality": "audio",
+    "task": [
+     "retr"
+    ],
+    "where": "an emergency siren is sounding",
+    "in_frozen_file": true,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-12T19:46:41-05:00",
+    "registered_phrase": "an emergency siren is sounding",
+    "wording_change": "cosmetic_or_none",
+    "wording_note": null
+   }
+  ],
+  "groupby": [
+   {
+    "key": "amazon/category",
+    "modality": "text",
+    "attribute": "what kind of product is being reviewed",
+    "in_frozen_file": true,
+    "registered_attribute": "what kind of product is being reviewed",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:24:55-05:00"
+   },
+   {
+    "key": "civil_comments/subtype",
+    "modality": "text",
+    "attribute": "the dominant type of toxicity in the comment",
+    "in_frozen_file": true,
+    "registered_attribute": "dominant toxicity subtype among toxic rows",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:24:02-05:00"
+   },
+   {
+    "key": "clinc/domain",
+    "modality": "text",
+    "attribute": "the domain of the user's request",
+    "in_frozen_file": true,
+    "registered_attribute": "domain (10-way; GT via published intent->domain map)",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:25:52-05:00"
+   },
+   {
+    "key": "coco/supercategory",
+    "modality": "image",
+    "attribute": "the general type of the most prominent object (e.g. person, vehicle, animal, food, furniture)",
+    "in_frozen_file": true,
+    "registered_attribute": "supercategory of the most prominent object (12-way)",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 23:07:22 -0500 c997852",
+    "first_paid_oracle_call": "2026-06-13T01:37:36-05:00"
+   },
+   {
+    "key": "cremad/emotion",
+    "modality": "audio",
+    "attribute": "the emotion expressed by the speaker",
+    "in_frozen_file": true,
+    "registered_attribute": "emotion (6-way)",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-13T01:32:29-05:00"
+   },
+   {
+    "key": "goemotions/emotion",
+    "modality": "text",
+    "attribute": "the primary emotion expressed by the commenter",
+    "in_frozen_file": true,
+    "registered_attribute": "emotion (28-way)",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:25:23-05:00"
+   },
+   {
+    "key": "inat/kingdom",
+    "modality": "image",
+    "attribute": "the kind of organism (e.g. bird, plant, insect, fungus, mammal, reptile)",
+    "in_frozen_file": true,
+    "registered_attribute": "taxonomic class (13-way kingdom/class level)",
+    "taxonomy_deviation": "implemented at kingdom level (measured G = 3), not the registered 13-way class level",
+    "registry_added": "2026-06-12 22:58:11 -0500 7c7e30d",
+    "first_paid_oracle_call": "2026-06-13T01:27:59-05:00"
+   },
+   {
+    "key": "massive/scenario",
+    "modality": "text",
+    "attribute": "the scenario of the user's request",
+    "in_frozen_file": true,
+    "registered_attribute": "scenario (18-way)",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 15:33:32 -0500 ced6fa6",
+    "first_paid_oracle_call": "2026-06-12T15:26:17-05:00"
+   },
+   {
+    "key": "msrvtt/category",
+    "modality": "video",
+    "attribute": "the category of the video",
+    "in_frozen_file": true,
+    "registered_attribute": "category (20-way)",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-13T01:34:08-05:00"
+   },
+   {
+    "key": "places/in_out",
+    "modality": "image",
+    "attribute": "whether the scene is indoor or outdoor",
+    "in_frozen_file": true,
+    "registered_attribute": "16 scene super-categories (devkit hierarchy)",
+    "taxonomy_deviation": "implemented as indoor/outdoor (G = 2), not the registered 16 super-categories",
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-13T01:29:36-05:00"
+   },
+   {
+    "key": "urban/source",
+    "modality": "audio",
+    "attribute": "the source of the sound",
+    "in_frozen_file": true,
+    "registered_attribute": "sound source (10-way published taxonomy)",
+    "taxonomy_deviation": null,
+    "registry_added": "2026-06-12 18:53:02 -0500 d20a0d4",
+    "first_paid_oracle_call": "2026-06-13T01:30:59-05:00"
+   }
+  ]
+ },
+ "protocol_items_not_run_as_registered": [
+  {
+   "area": "methods",
+   "registered": "LOTUS sem_agg and sem_topk",
+   "evidence": "experiments/lotus_baseline.py calls only sem_filter; no sem_agg/sem_topk call anywhere in the repository"
+  },
+  {
+   "area": "methods",
+   "registered": "Palimpzest (where workload maps)",
+   "evidence": "no Palimpzest code, result, or ledger tag"
+  },
+  {
+   "area": "methods",
+   "registered": "lc baseline on image/audio/video conditions",
+   "evidence": "lc rows exist only for the 20 text predicates (results/aggregation.jsonl, results/retrieval.jsonl)"
+  },
+  {
+   "area": "budgets",
+   "registered": "budget sweeps B in {32,...,1024} on COCO and Speech Commands",
+   "evidence": "only Civil Comments (civil_comments/toxic aggregation) was swept"
+  },
+  {
+   "area": "oracles",
+   "registered": "oracle-sensitivity ablation with Claude Haiku 4.5",
+   "evidence": "ablations.jsonl oracle_sensitivity has gpt-5.5 only (6 conditions x 5 trials); no ext/ablation/oracle/*/claude-* ledger tag"
+  },
+  {
+   "area": "datasets",
+   "registered": "COCO train2017 (118,287 images) scale run",
+   "evidence": "no ledger tag or result"
+  },
+  {
+   "area": "metrics",
+   "registered": "bootstrap CI with 1,000 resamples",
+   "evidence": "the runs use n_boot = 500 (run_text.py, run_media.py) and 400 for the perfect-oracle ablation (mosaic/stats.py)"
+  },
+  {
+   "area": "seeds",
+   "registered": "8 trials (seeds 0..7) for cheap text",
+   "evidence": "text aggregation at B = 128 uses 8 trials; text retrieval uses 3 (see trials_by_task)"
+  },
+  {
+   "area": "methods",
+   "registered": "uqe-batched default batch size 32 (frozen text)",
+   "evidence": "amended in the same file at ced6fa6 (2026-06-12 15:33:32 CDT) to 16 after the paid smoke probes probe/row, probe/b16, probe/b32 (15:28 CDT); H1 is evaluated on the amended default uqe_b16"
+  }
+ ],
+ "trials_by_task": {
+  "agg_B128": {
+   "text": [
+    8
+   ],
+   "image": [
+    3
+   ],
+   "audio": [
+    3
+   ],
+   "video": [
+    3
+   ]
+  },
+  "retr_B256": {
+   "text": [
+    3
+   ],
+   "image": [
+    3
+   ],
+   "audio": [
+    3
+   ],
+   "video": [
+    3
+   ]
+  }
+ },
+ "prevalence": {
+  "rule": "ratio_off = 1 if measured lies in the registered range (a point value is a degenerate range), else max(meas/hi, lo/meas); both columns are read from predicates.tex at their printed precision, so ratios <= 1.10 are within rounding of the printed values",
+  "n_predicates": 50,
+  "n_no_registered_prevalence": 10,
+  "no_registered_prevalence": [
+   "amazon/fully_satisfied",
+   "civil_comments/insult",
+   "clinc/kitchen",
+   "inat/bird",
+   "inat/fungus",
+   "inat/fungus_retr",
+   "inat/insect",
+   "inat/plant",
+   "k400/water",
+   "places/food"
+  ],
+  "n_registered": 40,
+  "n_within_rounding_le_1.10": 23,
+  "off_gt_1.10": [
+   "amazon/broken",
+   "amazon/dissatisfied",
+   "amazon/onestar_giftcard",
+   "coco/dog",
+   "coco/hair_drier",
+   "coco/person",
+   "coco/traffic_light",
+   "goemotions/anger",
+   "k400/dancing",
+   "k400/guitar",
+   "k400/instrument",
+   "msrvtt/cooking",
+   "msrvtt/music",
+   "places/ice_rink",
+   "places/outdoor",
+   "speech/fwd_bwd",
+   "speech/movement"
+  ],
+  "n_off_gt_1.10": 17,
+  "off_gt_1.25": [
+   "amazon/broken",
+   "amazon/onestar_giftcard",
+   "coco/dog",
+   "coco/hair_drier",
+   "coco/traffic_light",
+   "k400/dancing",
+   "k400/guitar",
+   "msrvtt/music",
+   "places/ice_rink",
+   "speech/movement"
+  ],
+  "n_off_gt_1.25": 10,
+  "off_ge_2x": [
+   "k400/guitar",
+   "msrvtt/music",
+   "places/ice_rink"
+  ],
+  "max_off": {
+   "key": "k400/guitar",
+   "kind": "predicate",
+   "prereg": "$\\sim$0.25\\%",
+   "meas": "1.0\\%",
+   "meas_pct": 1.0,
+   "registered": true,
+   "reg_lo": 0.25,
+   "reg_hi": 0.25,
+   "approx": true,
+   "ratio_off": 4.0
+  },
+  "groupby_G_mismatch": [
+   {
+    "key": "clinc/domain",
+    "kind": "group-by",
+    "G_prereg": 10,
+    "G_meas": 11,
+    "match": false
+   },
+   {
+    "key": "coco/supercategory",
+    "kind": "group-by",
+    "G_prereg": 12,
+    "G_meas": 13,
+    "match": false
+   },
+   {
+    "key": "places/in_out",
+    "kind": "group-by",
+    "G_prereg": 16,
+    "G_meas": 2,
+    "match": false
+   },
+   {
+    "key": "inat/kingdom",
+    "kind": "group-by",
+    "G_prereg": 13,
+    "G_meas": 3,
+    "match": false
+   }
+  ],
+  "rows": [
+   {
+    "key": "civil_comments/toxic",
+    "kind": "predicate",
+    "prereg": "8.0\\%",
+    "meas": "8.0\\%",
+    "meas_pct": 8.0,
+    "registered": true,
+    "reg_lo": 8.0,
+    "reg_hi": 8.0,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "civil_comments/insult",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "5.9\\%",
+    "meas_pct": 5.9,
+    "registered": false
+   },
+   {
+    "key": "civil_comments/severe",
+    "kind": "predicate",
+    "prereg": "1.7\\%",
+    "meas": "1.7\\%",
+    "meas_pct": 1.7,
+    "registered": true,
+    "reg_lo": 1.7,
+    "reg_hi": 1.7,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "civil_comments/threat",
+    "kind": "predicate",
+    "prereg": "0.24\\%",
+    "meas": "0.24\\%",
+    "meas_pct": 0.24,
+    "registered": true,
+    "reg_lo": 0.24,
+    "reg_hi": 0.24,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "civil_comments/subtype",
+    "kind": "group-by",
+    "G_prereg": 5,
+    "G_meas": 5,
+    "match": true
+   },
+   {
+    "key": "amazon/dissatisfied",
+    "kind": "predicate",
+    "prereg": "13--15\\%",
+    "meas": "18.7\\%",
+    "meas_pct": 18.7,
+    "registered": true,
+    "reg_lo": 13.0,
+    "reg_hi": 15.0,
+    "approx": false,
+    "ratio_off": 1.2467
+   },
+   {
+    "key": "amazon/fully_satisfied",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "64.3\\%",
+    "meas_pct": 64.3,
+    "registered": false
+   },
+   {
+    "key": "amazon/broken",
+    "kind": "predicate",
+    "prereg": "8--10\\%",
+    "meas": "13.4\\%",
+    "meas_pct": 13.4,
+    "registered": true,
+    "reg_lo": 8.0,
+    "reg_hi": 10.0,
+    "approx": false,
+    "ratio_off": 1.34
+   },
+   {
+    "key": "amazon/onestar_giftcard",
+    "kind": "predicate",
+    "prereg": "2--4\\%",
+    "meas": "1.4\\%",
+    "meas_pct": 1.4,
+    "registered": true,
+    "reg_lo": 2.0,
+    "reg_hi": 4.0,
+    "approx": false,
+    "ratio_off": 1.4286
+   },
+   {
+    "key": "amazon/category",
+    "kind": "group-by",
+    "G_prereg": 2,
+    "G_meas": 2,
+    "match": true
+   },
+   {
+    "key": "goemotions/gratitude",
+    "kind": "predicate",
+    "prereg": "6.1\\%",
+    "meas": "6.1\\%",
+    "meas_pct": 6.1,
+    "registered": true,
+    "reg_lo": 6.1,
+    "reg_hi": 6.1,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "goemotions/anger",
+    "kind": "predicate",
+    "prereg": "$\\sim$10\\%",
+    "meas": "8.7\\%",
+    "meas_pct": 8.7,
+    "registered": true,
+    "reg_lo": 10.0,
+    "reg_hi": 10.0,
+    "approx": true,
+    "ratio_off": 1.1494
+   },
+   {
+    "key": "goemotions/fear",
+    "kind": "predicate",
+    "prereg": "$\\sim$1.7\\%",
+    "meas": "1.7\\%",
+    "meas_pct": 1.7,
+    "registered": true,
+    "reg_lo": 1.7,
+    "reg_hi": 1.7,
+    "approx": true,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "goemotions/grief",
+    "kind": "predicate",
+    "prereg": "0.18\\%",
+    "meas": "0.18\\%",
+    "meas_pct": 0.18,
+    "registered": true,
+    "reg_lo": 0.18,
+    "reg_hi": 0.18,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "goemotions/emotion",
+    "kind": "group-by",
+    "G_prereg": 28,
+    "G_meas": 28,
+    "match": true
+   },
+   {
+    "key": "clinc/travel",
+    "kind": "predicate",
+    "prereg": "9.8\\%",
+    "meas": "9.8\\%",
+    "meas_pct": 9.8,
+    "registered": true,
+    "reg_lo": 9.8,
+    "reg_hi": 9.8,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "clinc/kitchen",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "9.8\\%",
+    "meas_pct": 9.8,
+    "registered": false
+   },
+   {
+    "key": "clinc/cancel",
+    "kind": "predicate",
+    "prereg": "$\\sim$2.0\\%",
+    "meas": "2.0\\%",
+    "meas_pct": 2.0,
+    "registered": true,
+    "reg_lo": 2.0,
+    "reg_hi": 2.0,
+    "approx": true,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "clinc/oos",
+    "kind": "predicate",
+    "prereg": "1.64\\%",
+    "meas": "1.6\\%",
+    "meas_pct": 1.6,
+    "registered": true,
+    "reg_lo": 1.64,
+    "reg_hi": 1.64,
+    "approx": false,
+    "ratio_off": 1.025
+   },
+   {
+    "key": "clinc/domain",
+    "kind": "group-by",
+    "G_prereg": 10,
+    "G_meas": 11,
+    "match": false
+   },
+   {
+    "key": "massive/calendar_set",
+    "kind": "predicate",
+    "prereg": "7.0\\%",
+    "meas": "7.0\\%",
+    "meas_pct": 7.0,
+    "registered": true,
+    "reg_lo": 7.0,
+    "reg_hi": 7.0,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "massive/weather",
+    "kind": "predicate",
+    "prereg": "5.0\\%",
+    "meas": "5.0\\%",
+    "meas_pct": 5.0,
+    "registered": true,
+    "reg_lo": 5.0,
+    "reg_hi": 5.0,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "massive/audio_volume",
+    "kind": "predicate",
+    "prereg": "2.5\\%",
+    "meas": "2.5\\%",
+    "meas_pct": 2.5,
+    "registered": true,
+    "reg_lo": 2.5,
+    "reg_hi": 2.5,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "massive/scenario",
+    "kind": "group-by",
+    "G_prereg": 18,
+    "G_meas": 18,
+    "match": true
+   },
+   {
+    "key": "coco/person",
+    "kind": "predicate",
+    "prereg": "$\\sim$45\\%",
+    "meas": "53.9\\%",
+    "meas_pct": 53.9,
+    "registered": true,
+    "reg_lo": 45.0,
+    "reg_hi": 45.0,
+    "approx": true,
+    "ratio_off": 1.1978
+   },
+   {
+    "key": "coco/dog",
+    "kind": "predicate",
+    "prereg": "$\\sim$5\\%",
+    "meas": "3.5\\%",
+    "meas_pct": 3.5,
+    "registered": true,
+    "reg_lo": 5.0,
+    "reg_hi": 5.0,
+    "approx": true,
+    "ratio_off": 1.4286
+   },
+   {
+    "key": "coco/traffic_light",
+    "kind": "predicate",
+    "prereg": "$\\sim$5\\%",
+    "meas": "3.8\\%",
+    "meas_pct": 3.8,
+    "registered": true,
+    "reg_lo": 5.0,
+    "reg_hi": 5.0,
+    "approx": true,
+    "ratio_off": 1.3158
+   },
+   {
+    "key": "coco/hair_drier",
+    "kind": "predicate",
+    "prereg": "$\\sim$0.3\\%",
+    "meas": "0.18\\%",
+    "meas_pct": 0.18,
+    "registered": true,
+    "reg_lo": 0.3,
+    "reg_hi": 0.3,
+    "approx": true,
+    "ratio_off": 1.6667
+   },
+   {
+    "key": "coco/supercategory",
+    "kind": "group-by",
+    "G_prereg": 12,
+    "G_meas": 13,
+    "match": false
+   },
+   {
+    "key": "places/outdoor",
+    "kind": "predicate",
+    "prereg": "$\\sim$50\\%",
+    "meas": "55.9\\%",
+    "meas_pct": 55.9,
+    "registered": true,
+    "reg_lo": 50.0,
+    "reg_hi": 50.0,
+    "approx": true,
+    "ratio_off": 1.118
+   },
+   {
+    "key": "places/food",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "5.2\\%",
+    "meas_pct": 5.2,
+    "registered": false
+   },
+   {
+    "key": "places/ice_rink",
+    "kind": "predicate",
+    "prereg": "0.27\\%",
+    "meas": "0.55\\%",
+    "meas_pct": 0.55,
+    "registered": true,
+    "reg_lo": 0.27,
+    "reg_hi": 0.27,
+    "approx": false,
+    "ratio_off": 2.037
+   },
+   {
+    "key": "places/in_out",
+    "kind": "group-by",
+    "G_prereg": 16,
+    "G_meas": 2,
+    "match": false
+   },
+   {
+    "key": "inat/bird",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "14.9\\%",
+    "meas_pct": 14.9,
+    "registered": false
+   },
+   {
+    "key": "inat/plant",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "42.7\\%",
+    "meas_pct": 42.7,
+    "registered": false
+   },
+   {
+    "key": "inat/fungus",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "3.4\\%",
+    "meas_pct": 3.4,
+    "registered": false
+   },
+   {
+    "key": "inat/insect",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "25.3\\%",
+    "meas_pct": 25.3,
+    "registered": false
+   },
+   {
+    "key": "inat/fungus_retr",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "3.4\\%",
+    "meas_pct": 3.4,
+    "registered": false
+   },
+   {
+    "key": "inat/kingdom",
+    "kind": "group-by",
+    "G_prereg": 13,
+    "G_meas": 3,
+    "match": false
+   },
+   {
+    "key": "speech/number",
+    "kind": "predicate",
+    "prereg": "$\\sim$37\\%",
+    "meas": "36.7\\%",
+    "meas_pct": 36.7,
+    "registered": true,
+    "reg_lo": 37.0,
+    "reg_hi": 37.0,
+    "approx": true,
+    "ratio_off": 1.0082
+   },
+   {
+    "key": "speech/movement",
+    "kind": "predicate",
+    "prereg": "$\\sim$11\\%",
+    "meas": "14.3\\%",
+    "meas_pct": 14.3,
+    "registered": true,
+    "reg_lo": 11.0,
+    "reg_hi": 11.0,
+    "approx": true,
+    "ratio_off": 1.3
+   },
+   {
+    "key": "speech/stop",
+    "kind": "predicate",
+    "prereg": "3.7\\%",
+    "meas": "3.7\\%",
+    "meas_pct": 3.7,
+    "registered": true,
+    "reg_lo": 3.7,
+    "reg_hi": 3.7,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "speech/fwd_bwd",
+    "kind": "predicate",
+    "prereg": "$\\sim$2.6\\%",
+    "meas": "3.1\\%",
+    "meas_pct": 3.1,
+    "registered": true,
+    "reg_lo": 2.6,
+    "reg_hi": 2.6,
+    "approx": true,
+    "ratio_off": 1.1923
+   },
+   {
+    "key": "urban/dog_bark",
+    "kind": "predicate",
+    "prereg": "11.5\\%",
+    "meas": "11.5\\%",
+    "meas_pct": 11.5,
+    "registered": true,
+    "reg_lo": 11.5,
+    "reg_hi": 11.5,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "urban/construction",
+    "kind": "predicate",
+    "prereg": "$\\sim$34\\%",
+    "meas": "34.4\\%",
+    "meas_pct": 34.4,
+    "registered": true,
+    "reg_lo": 34.0,
+    "reg_hi": 34.0,
+    "approx": true,
+    "ratio_off": 1.0118
+   },
+   {
+    "key": "urban/siren",
+    "kind": "predicate",
+    "prereg": "10.6\\%",
+    "meas": "10.6\\%",
+    "meas_pct": 10.6,
+    "registered": true,
+    "reg_lo": 10.6,
+    "reg_hi": 10.6,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "urban/gunshot",
+    "kind": "predicate",
+    "prereg": "4.3\\%",
+    "meas": "4.3\\%",
+    "meas_pct": 4.3,
+    "registered": true,
+    "reg_lo": 4.3,
+    "reg_hi": 4.3,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "urban/source",
+    "kind": "group-by",
+    "G_prereg": 10,
+    "G_meas": 10,
+    "match": true
+   },
+   {
+    "key": "cremad/angry",
+    "kind": "predicate",
+    "prereg": "17.1\\%",
+    "meas": "17.1\\%",
+    "meas_pct": 17.1,
+    "registered": true,
+    "reg_lo": 17.1,
+    "reg_hi": 17.1,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "cremad/neutral",
+    "kind": "predicate",
+    "prereg": "14.6\\%",
+    "meas": "14.6\\%",
+    "meas_pct": 14.6,
+    "registered": true,
+    "reg_lo": 14.6,
+    "reg_hi": 14.6,
+    "approx": false,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "cremad/fear",
+    "kind": "predicate",
+    "prereg": "$\\sim$17\\%",
+    "meas": "17.1\\%",
+    "meas_pct": 17.1,
+    "registered": true,
+    "reg_lo": 17.0,
+    "reg_hi": 17.0,
+    "approx": true,
+    "ratio_off": 1.0059
+   },
+   {
+    "key": "cremad/emotion",
+    "kind": "group-by",
+    "G_prereg": 6,
+    "G_meas": 6,
+    "match": true
+   },
+   {
+    "key": "msrvtt/music",
+    "kind": "predicate",
+    "prereg": "$\\sim$15\\%",
+    "meas": "7.3\\%",
+    "meas_pct": 7.3,
+    "registered": true,
+    "reg_lo": 15.0,
+    "reg_hi": 15.0,
+    "approx": true,
+    "ratio_off": 2.0548
+   },
+   {
+    "key": "msrvtt/food",
+    "kind": "predicate",
+    "prereg": "$\\sim$8--10\\%",
+    "meas": "9.8\\%",
+    "meas_pct": 9.8,
+    "registered": true,
+    "reg_lo": 8.0,
+    "reg_hi": 10.0,
+    "approx": true,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "msrvtt/cooking",
+    "kind": "predicate",
+    "prereg": "$\\sim$4--5\\%",
+    "meas": "3.4\\%",
+    "meas_pct": 3.4,
+    "registered": true,
+    "reg_lo": 4.0,
+    "reg_hi": 5.0,
+    "approx": true,
+    "ratio_off": 1.1765
+   },
+   {
+    "key": "msrvtt/ad",
+    "kind": "predicate",
+    "prereg": "$\\sim$1--2\\%",
+    "meas": "1.8\\%",
+    "meas_pct": 1.8,
+    "registered": true,
+    "reg_lo": 1.0,
+    "reg_hi": 2.0,
+    "approx": true,
+    "ratio_off": 1.0
+   },
+   {
+    "key": "msrvtt/category",
+    "kind": "group-by",
+    "G_prereg": 20,
+    "G_meas": 20,
+    "match": true
+   },
+   {
+    "key": "k400/dancing",
+    "kind": "predicate",
+    "prereg": "$\\sim$2.5\\%",
+    "meas": "3.2\\%",
+    "meas_pct": 3.2,
+    "registered": true,
+    "reg_lo": 2.5,
+    "reg_hi": 2.5,
+    "approx": true,
+    "ratio_off": 1.28
+   },
+   {
+    "key": "k400/instrument",
+    "kind": "predicate",
+    "prereg": "$\\sim$5\\%",
+    "meas": "5.8\\%",
+    "meas_pct": 5.8,
+    "registered": true,
+    "reg_lo": 5.0,
+    "reg_hi": 5.0,
+    "approx": true,
+    "ratio_off": 1.16
+   },
+   {
+    "key": "k400/water",
+    "kind": "predicate",
+    "prereg": "--",
+    "meas": "4.0\\%",
+    "meas_pct": 4.0,
+    "registered": false
+   },
+   {
+    "key": "k400/guitar",
+    "kind": "predicate",
+    "prereg": "$\\sim$0.25\\%",
+    "meas": "1.0\\%",
+    "meas_pct": 1.0,
+    "registered": true,
+    "reg_lo": 0.25,
+    "reg_hi": 0.25,
+    "approx": true,
+    "ratio_off": 4.0
+   }
+  ]
+ },
+ "H1": {
+  "registered": "uqe-batched >= 30% rel. error reduction vs uqe on vision aggregation at equal budget",
+  "operationalised": "B = 128; uqe_b16 (amended default) vs uqe; mean rel_err over matched trials per condition; vision = image + video (video frames use the vision oracle)",
+  "image_and_video": {
+   "n_conditions": 12,
+   "n_meet_30pct": 5,
+   "mean_uqe_rel_err": 1.6281981103264618,
+   "mean_uqe_b16_rel_err": 1.0747909925017332,
+   "pooled_rel_reduction": 0.33988930113287485,
+   "median_per_condition_reduction": 0.20572981215168412,
+   "paired_bootstrap_uqe_minus_b16": {
+    "diff": 0.5534071178247287,
+    "ci_lo": 0.14021456310416855,
+    "ci_hi": 1.029078535656302,
+    "p": 0.013398660133986601,
+    "n": 12
+   }
+  },
+  "image_only": {
+   "n_conditions": 7,
+   "n_meet_30pct": 4,
+   "mean_uqe_rel_err": 1.8664995049660722,
+   "mean_uqe_b16_rel_err": 1.0322826454120073,
+   "pooled_rel_reduction": 0.44694191310231746,
+   "median_per_condition_reduction": 0.38251519144955737,
+   "paired_bootstrap_uqe_minus_b16": {
+    "diff": 0.834216859554065,
+    "ci_lo": 0.24038076760986166,
+    "ci_hi": 1.602819430864934,
+    "p": 0.016998300169983,
+    "n": 7
+   }
+  },
+  "per_condition": [
+   {
+    "condition": "coco/dog",
+    "modality": "image",
+    "n_trials": 3,
+    "uqe_rel_err": 2.764234882633309,
+    "uqe_b16_rel_err": 0.9928808011588653,
+    "rel_reduction": 0.6408117098164208,
+    "meets_30pct": true
+   },
+   {
+    "condition": "coco/person",
+    "modality": "image",
+    "n_trials": 3,
+    "uqe_rel_err": 0.1198636175613526,
+    "uqe_b16_rel_err": 0.1734244931116048,
+    "rel_reduction": -0.44684848196607185,
+    "meets_30pct": false
+   },
+   {
+    "condition": "inat/bird",
+    "modality": "image",
+    "n_trials": 3,
+    "uqe_rel_err": 0.3090704897266134,
+    "uqe_b16_rel_err": 0.11246609379853008,
+    "rel_reduction": 0.6361150690963367,
+    "meets_30pct": true
+   },
+   {
+    "condition": "inat/fungus",
+    "modality": "image",
+    "n_trials": 3,
+    "uqe_rel_err": 4.964201884245871,
+    "uqe_b16_rel_err": 3.0653192500993085,
+    "rel_reduction": 0.38251519144955737,
+    "meets_30pct": true
+   },
+   {
+    "condition": "inat/plant",
+    "modality": "image",
+    "n_trials": 3,
+    "uqe_rel_err": 0.2728905708442115,
+    "uqe_b16_rel_err": 0.3089417783669713,
+    "rel_reduction": -0.13210865956721096,
+    "meets_30pct": false
+   },
+   {
+    "condition": "k400/dancing",
+    "modality": "video",
+    "n_trials": 3,
+    "uqe_rel_err": 2.216243241482639,
+    "uqe_b16_rel_err": 2.380244718042255,
+    "rel_reduction": -0.0739997638751515,
+    "meets_30pct": false
+   },
+   {
+    "condition": "k400/instrument",
+    "modality": "video",
+    "n_trials": 3,
+    "uqe_rel_err": 0.46644162460101746,
+    "uqe_b16_rel_err": 0.3272296015180265,
+    "rel_reduction": 0.29845540307872276,
+    "meets_30pct": false
+   },
+   {
+    "condition": "k400/water",
+    "modality": "video",
+    "n_trials": 3,
+    "uqe_rel_err": 1.759512809016439,
+    "uqe_b16_rel_err": 1.560680434298748,
+    "rel_reduction": 0.11300422122464548,
+    "meets_30pct": false
+   },
+   {
+    "condition": "msrvtt/food",
+    "modality": "video",
+    "n_trials": 3,
+    "uqe_rel_err": 0.3225114634378594,
+    "uqe_b16_rel_err": 0.29007912561212035,
+    "rel_reduction": 0.1005618140825808,
+    "meets_30pct": false
+   },
+   {
+    "condition": "msrvtt/music",
+    "modality": "video",
+    "n_trials": 3,
+    "uqe_rel_err": 1.7081716506170805,
+    "uqe_b16_rel_err": 1.1132795126655972,
+    "rel_reduction": 0.3482625049634662,
+    "meets_30pct": true
+   },
+   {
+    "condition": "places/food",
+    "modality": "image",
+    "n_trials": 3,
+    "uqe_rel_err": 4.569678667823403,
+    "uqe_b16_rel_err": 2.497647966069018,
+    "rel_reduction": 0.4534302852286374,
+    "meets_30pct": true
+   },
+   {
+    "condition": "places/outdoor",
+    "modality": "image",
+    "n_trials": 3,
+    "uqe_rel_err": 0.06555642192774548,
+    "uqe_b16_rel_err": 0.07529813527975303,
+    "rel_reduction": -0.14860044318380594,
+    "meets_30pct": false
+   }
+  ],
+  "holds_pooled": true,
+  "holds_per_condition_majority": false
+ },
+ "H2": {
+  "registered": "stratified CI coverage within +-5pp of nominal (90/95)",
+  "interval": "stratified bootstrap (mosaic.stats.stratified_bootstrap_ci; 500 resamples in the runs, 400 in the perfect-oracle ablation)",
+  "real_oracle_uqe_all_budgets_cov90": {
+   "coverage": 0.39669421487603307,
+   "n_runs": 121,
+   "nominal": 0.9,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_all_budgets_cov95": {
+   "coverage": 0.42613636363636365,
+   "n_runs": 176,
+   "nominal": 0.95,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_B128_cov90": {
+   "coverage": 0.4875,
+   "n_runs": 80,
+   "nominal": 0.9,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_B128_cov95": {
+   "coverage": 0.4626865671641791,
+   "n_runs": 134,
+   "nominal": 0.95,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_b16_all_budgets_cov90": {
+   "coverage": 0.075,
+   "n_runs": 120,
+   "nominal": 0.9,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_b16_all_budgets_cov95": {
+   "coverage": 0.2,
+   "n_runs": 175,
+   "nominal": 0.95,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_b16_B128_cov90": {
+   "coverage": 0.1,
+   "n_runs": 80,
+   "nominal": 0.9,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_b16_B128_cov95": {
+   "coverage": 0.2462686567164179,
+   "n_runs": 134,
+   "nominal": 0.95,
+   "within_5pp": false
+  },
+  "real_oracle_uqe_B128_cov95_per_condition": {
+   "n_conditions": 28,
+   "n_within_5pp": 0
+  },
+  "perfect_oracle_cov90": {
+   "mean_coverage": 0.8634999999999999,
+   "n_conditions": 10,
+   "nominal": 0.9,
+   "within_5pp": true,
+   "n_conditions_within_5pp": 6,
+   "min": 0.84,
+   "max": 0.89
+  },
+  "perfect_oracle_cov95": {
+   "mean_coverage": 0.921,
+   "n_conditions": 10,
+   "nominal": 0.95,
+   "within_5pp": true,
+   "n_conditions_within_5pp": 7,
+   "min": 0.885,
+   "max": 0.96
+  },
+  "real_oracle_all_uqe_variants_cov95": {
+   "coverage": 0.3125,
+   "n_runs": 352
+  },
+  "raw_rows_all_uqe_variants_cov95": {
+   "coverage": 0.354978354978355,
+   "n_runs": 462,
+   "note": "every cached record of uqe, uqe_b16 and uqe_b32, without deduplication"
+  },
+  "holds_real_oracle": false,
+  "holds_perfect_oracle": true
+ },
+ "H3": {
+  "registered": "UQE Pareto-dominates udf and lc on >= 80% of tier-1 conditions",
+  "tier1": "the 13 datasets of the benchmark (all registered datasets; PREREGISTRATION.md names only CelebA as tier 2)",
+  "error": "aggregation: mean rel_err at B=128; retrieval: 1 - mean F1 at B=256",
+  "cost": "mean ledger cost_usd per query (cost_usd field of each result row)",
+  "dominance": "err <= and cost <=, one strictly",
+  "uqe": {
+   "n_cells": 51,
+   "n_cells_with_lc": 20,
+   "n_dom_both_on_cells_with_lc": 0,
+   "frac_dom_both_on_cells_with_lc": 0.0,
+   "n_dom_both_over_all_cells": 0,
+   "frac_dom_both_over_all_cells": 0.0,
+   "n_dom_udf": 23,
+   "frac_dom_udf": 0.45098039215686275,
+   "n_dom_lc": 0,
+   "n_lower_err_than_udf": 38,
+   "n_cheaper_than_udf": 28
+  },
+  "uqe_b16": {
+   "n_cells": 51,
+   "n_cells_with_lc": 20,
+   "n_dom_both_on_cells_with_lc": 6,
+   "frac_dom_both_on_cells_with_lc": 0.3,
+   "n_dom_both_over_all_cells": 6,
+   "frac_dom_both_over_all_cells": 0.11764705882352941,
+   "n_dom_udf": 33,
+   "frac_dom_udf": 0.6470588235294118,
+   "n_dom_lc": 6,
+   "n_lower_err_than_udf": 34,
+   "n_cheaper_than_udf": 50
+  },
+  "groupby_vs_lc_supplementary": {
+   "n": 11,
+   "n_dom_lc": 1,
+   "note": "group-by has no udf baseline; error = mean EMD",
+   "cells": [
+    {
+     "config": "amazon/category",
+     "metrics": {
+      "uqe": {
+       "err": 0.703471671851173,
+       "cost": 0.007218833333325847
+      },
+      "lc": {
+       "err": 0.5670417715821842,
+       "cost": 0.004040883333341109
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "civil_comments/subtype",
+     "metrics": {
+      "uqe": {
+       "err": 0.6762077549305573,
+       "cost": 0.0019603833333311136
+      },
+      "lc": {
+       "err": 0.6041574413185339,
+       "cost": 0.0031862166666674816
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "clinc/domain",
+     "metrics": {
+      "uqe": {
+       "err": 0.7321350757710169,
+       "cost": 0.0040430833333336596
+      },
+      "lc": {
+       "err": 0.6479180897150972,
+       "cost": 0.004233300000000402
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "coco/supercategory",
+     "metrics": {
+      "uqe": {
+       "err": 0.4058698965694461,
+       "cost": 0.015777533333325284
+      },
+      "lc": {
+       "err": 0.238375310691294,
+       "cost": 0.010251533333340982
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "cremad/emotion",
+     "metrics": {
+      "uqe": {
+       "err": 0.6582685235173457,
+       "cost": 0.14836160000000595
+      },
+      "lc": {
+       "err": 0.6707876837711141,
+       "cost": 0.18177653333332464
+      }
+     },
+     "dom_lc": true
+    },
+    {
+     "config": "goemotions/emotion",
+     "metrics": {
+      "uqe": {
+       "err": 0.5781650283579851,
+       "cost": 0.004630633333325325
+      },
+      "lc": {
+       "err": 0.5976285799580309,
+       "cost": 0.004044283333342946
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "inat/kingdom",
+     "metrics": {
+      "uqe": {
+       "err": 0.6178836817045,
+       "cost": 0.01388961666666925
+      },
+      "lc": {
+       "err": 0.533733520421595,
+       "cost": 0.010088583333337434
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "massive/scenario",
+     "metrics": {
+      "uqe": {
+       "err": 0.7426827484571219,
+       "cost": 0.004053983333335509
+      },
+      "lc": {
+       "err": 0.6152408513518005,
+       "cost": 0.0036524833333260176
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "msrvtt/category",
+     "metrics": {
+      "uqe": {
+       "err": 0.6625238698114454,
+       "cost": 0.012486183333332216
+      },
+      "lc": {
+       "err": 0.5003007988739939,
+       "cost": 0.013426266666670017
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "places/in_out",
+     "metrics": {
+      "uqe": {
+       "err": 0.11596895438828818,
+       "cost": 0.00610153333332164
+      },
+      "lc": {
+       "err": 0.16904614350277947,
+       "cost": 0.006055433333339503
+      }
+     },
+     "dom_lc": false
+    },
+    {
+     "config": "urban/source",
+     "metrics": {
+      "uqe": {
+       "err": 0.6225164327869652,
+       "cost": 0.15794986666667418
+      },
+      "lc": {
+       "err": 0.6181628803154492,
+       "cost": 0.194775066666665
+      }
+     },
+     "dom_lc": false
+    }
+   ]
+  },
+  "holds": false,
+  "holds_on_cells_with_lc": false,
+  "cells": [
+   {
+    "condition": "amazon/dissatisfied",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.3635246904408423,
+      "cost": 0.002960512499997847,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.4551908771961485,
+      "cost": 0.0029802125000006896,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.30339039000662216,
+      "cost": 0.0018275312499991259,
+      "n": 8
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "amazon/dissatisfied",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.5337429228482156,
+      "cost": 0.001750768750003573,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.4551908771961485,
+      "cost": 0.0029802125000006896,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.30339039000662216,
+      "cost": 0.0018275312499991259,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "amazon/fully_satisfied",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.4264784212262546,
+      "cost": 0.003036174999998309,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.3878192724348057,
+      "cost": 0.003056187499998586,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.18251669463740544,
+      "cost": 0.0028287562500004526,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "amazon/fully_satisfied",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.09204719382323354,
+      "cost": 0.0017110375000015665,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.3878192724348057,
+      "cost": 0.003056187499998586,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.18251669463740544,
+      "cost": 0.0028287562500004526,
+      "n": 8
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": true,
+    "dom_both": true
+   },
+   {
+    "condition": "civil_comments/insult",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.2590063493875165,
+      "cost": 0.003527287500000753,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.31434915657794693,
+      "cost": 0.0035645374999973,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.85300555456474,
+      "cost": 0.0025226749999998077,
+      "n": 8
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "civil_comments/insult",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 2.1931803799021794,
+      "cost": 0.002296775000001361,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.31434915657794693,
+      "cost": 0.0035645374999973,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.85300555456474,
+      "cost": 0.0025226749999998077,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "civil_comments/toxic",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.975308087664049,
+      "cost": 0.0032476375000012325,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.7951288195911913,
+      "cost": 0.0037232999999989858,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.5566583924915474,
+      "cost": 0.0027880937499986658,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "civil_comments/toxic",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 2.9497450291983327,
+      "cost": 0.0022876250000010145,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.7951288195911913,
+      "cost": 0.0037232999999989858,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.5566583924915474,
+      "cost": 0.0027880937499986658,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "clinc/kitchen",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.20629755291005297,
+      "cost": 0.002191200000002169,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.23372395833333331,
+      "cost": 0.0021753500000016857,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.28434244791666663,
+      "cost": 0.0007452937499969892,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "clinc/kitchen",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.44717847388119114,
+      "cost": 0.0009094687499988652,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.23372395833333331,
+      "cost": 0.0021753500000016857,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.28434244791666663,
+      "cost": 0.0007452937499969892,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "clinc/travel",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.27884157509157514,
+      "cost": 0.002273224999989054,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.42236328124999994,
+      "cost": 0.0022571249999963072,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.2762044270833333,
+      "cost": 0.0007231250000074851,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "clinc/travel",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 1.2569411172161167,
+      "cost": 0.0009346187500085534,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.42236328124999994,
+      "cost": 0.0022571249999963072,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.2762044270833333,
+      "cost": 0.0007231250000074851,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "coco/dog",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 2.764234882633309,
+      "cost": 0.005993583333340287,
+      "n": 3
+     },
+     "udf": {
+      "err": 2.3103813559322033,
+      "cost": 0.005804133333327854,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "coco/dog",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.9928808011588653,
+      "cost": 0.0024258499999992487,
+      "n": 3
+     },
+     "udf": {
+      "err": 2.3103813559322033,
+      "cost": 0.005804133333327854,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "coco/person",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.1198636175613526,
+      "cost": 0.005601183333330558,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.06199715311300904,
+      "cost": 0.00537316666665788,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "coco/person",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.1734244931116048,
+      "cost": 0.0027073833333399002,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.06199715311300904,
+      "cost": 0.00537316666665788,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "cremad/angry",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 1.0,
+      "cost": 0.10336506666666878,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.0,
+      "cost": 0.09998933333332616,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "cremad/angry",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.8349943176851123,
+      "cost": 0.05275160000000293,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.0,
+      "cost": 0.09998933333332616,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "cremad/neutral",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 3.056904848235355,
+      "cost": 0.10572440000000445,
+      "n": 3
+     },
+     "udf": {
+      "err": 4.322069979153696,
+      "cost": 0.10251159999999497,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "cremad/neutral",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 5.468498229767778,
+      "cost": 0.052858000000005255,
+      "n": 3
+     },
+     "udf": {
+      "err": 4.322069979153696,
+      "cost": 0.10251159999999497,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "goemotions/anger",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.7317543738771843,
+      "cost": 0.0022451750000023196,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.5213273163813694,
+      "cost": 0.002263037499993459,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.4538232110867835,
+      "cost": 0.0011500624999989384,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "goemotions/anger",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 1.2187272459714735,
+      "cost": 0.0010924250000066138,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.5213273163813694,
+      "cost": 0.002263037499993459,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.4538232110867835,
+      "cost": 0.0011500624999989384,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "goemotions/gratitude",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.38552840066269833,
+      "cost": 0.0021948624999996724,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.2755278279958677,
+      "cost": 0.002212887499995375,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.28665154254320063,
+      "cost": 0.000820287500005179,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "goemotions/gratitude",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 1.0890715603267258,
+      "cost": 0.0010751624999993936,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.2755278279958677,
+      "cost": 0.002212887499995375,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.28665154254320063,
+      "cost": 0.000820287500005179,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "inat/bird",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.3090704897266134,
+      "cost": 0.007324000000001736,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.5421713772992373,
+      "cost": 0.0073793333333280016,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/bird",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.11246609379853008,
+      "cost": 0.00247448333333485,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.5421713772992373,
+      "cost": 0.0073793333333280016,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/fungus",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 4.964201884245871,
+      "cost": 0.009190666666664052,
+      "n": 3
+     },
+     "udf": {
+      "err": 5.2622189638318675,
+      "cost": 0.009962666666676038,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/fungus",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 3.0653192500993085,
+      "cost": 0.003543650000002193,
+      "n": 3
+     },
+     "udf": {
+      "err": 5.2622189638318675,
+      "cost": 0.009962666666676038,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/plant",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.2728905708442115,
+      "cost": 0.006712333333316185,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.2865351596035277,
+      "cost": 0.006690583333342677,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/plant",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.3089417783669713,
+      "cost": 0.003202400000001641,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.2865351596035277,
+      "cost": 0.006690583333342677,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/dancing",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 2.216243241482639,
+      "cost": 0.009377516666669786,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.893313953488372,
+      "cost": 0.009158666666669054,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/dancing",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 2.380244718042255,
+      "cost": 0.0063056833333329605,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.893313953488372,
+      "cost": 0.009158666666669054,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/instrument",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.46644162460101746,
+      "cost": 0.009677450000007562,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.8981854838709676,
+      "cost": 0.009330449999993107,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/instrument",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.3272296015180265,
+      "cost": 0.006166249999997338,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.8981854838709676,
+      "cost": 0.009330449999993107,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/water",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 1.759512809016439,
+      "cost": 0.009267433333339644,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.7765598761544922,
+      "cost": 0.008931416666664896,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/water",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 1.560680434298748,
+      "cost": 0.006557016666666489,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.7765598761544922,
+      "cost": 0.008931416666664896,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "massive/calendar_set",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.0973484848484849,
+      "cost": 0.0021199625000036804,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.31927806712962964,
+      "cost": 0.002053899999996389,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.44408275462962965,
+      "cost": 0.000788168750002427,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "massive/calendar_set",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 3.088368458245001,
+      "cost": 0.0008667499999965855,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.31927806712962964,
+      "cost": 0.002053899999996389,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.44408275462962965,
+      "cost": 0.000788168750002427,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "massive/weather",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.29676344597810567,
+      "cost": 0.0020234624999986295,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.3967809227748691,
+      "cost": 0.001960300000000359,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.3430137434554974,
+      "cost": 0.000499556249998534,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "massive/weather",
+    "task": "agg",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.49524779866730134,
+      "cost": 0.0008861312500023644,
+      "n": 8
+     },
+     "udf": {
+      "err": 0.3967809227748691,
+      "cost": 0.001960300000000359,
+      "n": 8
+     },
+     "lc": {
+      "err": 0.3430137434554974,
+      "cost": 0.000499556249998534,
+      "n": 8
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "msrvtt/food",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.3225114634378594,
+      "cost": 0.0068511333333466,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.40122673434856176,
+      "cost": 0.006782049999988733,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "msrvtt/food",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.29007912561212035,
+      "cost": 0.0034952499999955458,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.40122673434856176,
+      "cost": 0.006782049999988733,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "msrvtt/music",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 1.7081716506170805,
+      "cost": 0.007332933333325779,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.842201000454752,
+      "cost": 0.007234350000004497,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "msrvtt/music",
+    "task": "agg",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 1.1132795126655972,
+      "cost": 0.00476371666667319,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.842201000454752,
+      "cost": 0.007234350000004497,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "places/food",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 4.569678667823403,
+      "cost": 0.007471450000006523,
+      "n": 3
+     },
+     "udf": {
+      "err": 3.952713815789474,
+      "cost": 0.0072519333333313325,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "places/food",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 2.497647966069018,
+      "cost": 0.0031975500000006227,
+      "n": 3
+     },
+     "udf": {
+      "err": 3.952713815789474,
+      "cost": 0.0072519333333313325,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "places/outdoor",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.06555642192774548,
+      "cost": 0.005518133333339392,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.08564389297385622,
+      "cost": 0.0053792333333149145,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "places/outdoor",
+    "task": "agg",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.07529813527975303,
+      "cost": 0.0026917666666766613,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.08564389297385622,
+      "cost": 0.0053792333333149145,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/movement",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.12734663863277973,
+      "cost": 0.08491373333331846,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.06786553335669418,
+      "cost": 0.08528426666667126,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/movement",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.229641676858245,
+      "cost": 0.03430066666667623,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.06786553335669418,
+      "cost": 0.08528426666667126,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/number",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.0928751174727566,
+      "cost": 0.07901360000000561,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.15200899122213826,
+      "cost": 0.07896080000000438,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/number",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.03254159749762816,
+      "cost": 0.033898266666663325,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.15200899122213826,
+      "cost": 0.07896080000000438,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/construction",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.22917125220458553,
+      "cost": 0.13119386666666819,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.2621151606615104,
+      "cost": 0.1273240000000063,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/construction",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.18788453159041388,
+      "cost": 0.06867666666665666,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.2621151606615104,
+      "cost": 0.1273240000000063,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/dog_bark",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.5884111111111109,
+      "cost": 0.11272853333332478,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9422883838383838,
+      "cost": 0.10864400000000766,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/dog_bark",
+    "task": "agg",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 1.0507277077497665,
+      "cost": 0.06753826666666403,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9422883838383838,
+      "cost": 0.10864400000000766,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "amazon/broken",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.14787184646339577,
+      "cost": 0.005780933333340954,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.8779480704480704,
+      "cost": 0.0063159666666763314,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.8803300352179623,
+      "cost": 0.003117766666652718,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "amazon/broken",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.2045871312517508,
+      "cost": 0.002618533333323588,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.8779480704480704,
+      "cost": 0.0063159666666763314,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.8803300352179623,
+      "cost": 0.003117766666652718,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": true,
+    "dom_both": true
+   },
+   {
+    "condition": "amazon/onestar_giftcard",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.9811284232336863,
+      "cost": 0.005051833333340028,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9841568372496208,
+      "cost": 0.006273066666665272,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.984575631087259,
+      "cost": 0.0027463166666639913,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "amazon/onestar_giftcard",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.9771395305562232,
+      "cost": 0.0019359499999988354,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9841568372496208,
+      "cost": 0.006273066666665272,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.984575631087259,
+      "cost": 0.0027463166666639913,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": true,
+    "dom_both": true
+   },
+   {
+    "condition": "civil_comments/severe",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.8800245353797846,
+      "cost": 0.006751466666656825,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9974160206718347,
+      "cost": 0.007193433333336922,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9824246672142026,
+      "cost": 0.004254466666670472,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "civil_comments/severe",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.750780377348303,
+      "cost": 0.0032011000000030285,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9974160206718347,
+      "cost": 0.007193433333336922,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9824246672142026,
+      "cost": 0.004254466666670472,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": true,
+    "dom_both": true
+   },
+   {
+    "condition": "civil_comments/threat",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.9066484307367624,
+      "cost": 0.007699666666667326,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9974259974259975,
+      "cost": 0.007177600000005668,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9974554707379135,
+      "cost": 0.00410446666667023,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "civil_comments/threat",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.728858962464552,
+      "cost": 0.004064283333330347,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9974259974259975,
+      "cost": 0.007177600000005668,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9974554707379135,
+      "cost": 0.00410446666667023,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": true,
+    "dom_both": true
+   },
+   {
+    "condition": "civil_comments/toxic",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.44314506451354835,
+      "cost": 0.005473400000009103,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.930414907467716,
+      "cost": 0.0074721333333324464,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9038840873547315,
+      "cost": 0.004962750000004235,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "civil_comments/toxic",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.371703315740285,
+      "cost": 0.003843716666655913,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.930414907467716,
+      "cost": 0.0074721333333324464,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9038840873547315,
+      "cost": 0.004962750000004235,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": true,
+    "dom_both": true
+   },
+   {
+    "condition": "clinc/cancel",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.5625963166655351,
+      "cost": 0.003554733333335965,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9794475794475795,
+      "cost": 0.004519733333334368,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9795067527891955,
+      "cost": 0.0009892833333348487,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "clinc/cancel",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.5980117855933901,
+      "cost": 0.0017003166666616683,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9794475794475795,
+      "cost": 0.004519733333334368,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9795067527891955,
+      "cost": 0.0009892833333348487,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "clinc/oos",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.9971593745178651,
+      "cost": 0.006237199999996316,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9749332386908645,
+      "cost": 0.0061139333333244394,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9732792245514448,
+      "cost": 0.0036763000000140287,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "clinc/oos",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 1.0,
+      "cost": 0.00194171666667368,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9749332386908645,
+      "cost": 0.0061139333333244394,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9732792245514448,
+      "cost": 0.0036763000000140287,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "coco/hair_drier",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.9794871794871796,
+      "cost": 0.013343916666665715,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.0,
+      "cost": 0.0075648166666629395,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "coco/hair_drier",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.842809364548495,
+      "cost": 0.009510066666668612,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.0,
+      "cost": 0.0075648166666629395,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "coco/traffic_light",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.5498812028837371,
+      "cost": 0.008706533333338484,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9390615131994443,
+      "cost": 0.009854816666660327,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "coco/traffic_light",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.6052561914323963,
+      "cost": 0.007010150000004008,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9390615131994443,
+      "cost": 0.009854816666660327,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "cremad/fear",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 1.0,
+      "cost": 0.2004255999999979,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.0,
+      "cost": 0.1907381333333357,
+      "n": 3
+     }
+    },
+    "dom_udf": false,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "cremad/fear",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.9443760689172548,
+      "cost": 0.10388986666666256,
+      "n": 3
+     },
+     "udf": {
+      "err": 1.0,
+      "cost": 0.1907381333333357,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "goemotions/fear",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.5137394073108869,
+      "cost": 0.0032352666666781715,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9949201741654572,
+      "cost": 0.0044962999999995645,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9898117596721492,
+      "cost": 0.0014323166666656562,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "goemotions/fear",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.8102908573948353,
+      "cost": 0.0021234833333304928,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9949201741654572,
+      "cost": 0.0044962999999995645,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9898117596721492,
+      "cost": 0.0014323166666656562,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "goemotions/grief",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.8453850983904928,
+      "cost": 0.0032804000000036617,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9920634920634921,
+      "cost": 0.004635299999999158,
+      "n": 3
+     },
+     "lc": {
+      "err": 1.0,
+      "cost": 0.001418749999999136,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "goemotions/grief",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.7789487590144503,
+      "cost": 0.002142733333329261,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9920634920634921,
+      "cost": 0.004635299999999158,
+      "n": 3
+     },
+     "lc": {
+      "err": 1.0,
+      "cost": 0.001418749999999136,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "inat/fungus_retr",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.33854977176055606,
+      "cost": 0.011849016666654203,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9410243462665564,
+      "cost": 0.014358733333333854,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/fungus_retr",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.5811716642607817,
+      "cost": 0.00850526666667406,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9410243462665564,
+      "cost": 0.014358733333333854,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/insect",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.127544648943422,
+      "cost": 0.011654616666665637,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.6706350917245208,
+      "cost": 0.014764799999994693,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "inat/insect",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.0368397004744904,
+      "cost": 0.004478866666668561,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.6706350917245208,
+      "cost": 0.014764799999994693,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/guitar",
+    "task": "retr",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.2717501639039291,
+      "cost": 0.011175433333325676,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9718740407929514,
+      "cost": 0.018027016666659772,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "k400/guitar",
+    "task": "retr",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.42949536727287474,
+      "cost": 0.011266050000007985,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9718740407929514,
+      "cost": 0.018027016666659772,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "massive/audio_volume",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.10129702759949706,
+      "cost": 0.0016600333333182486,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9794668448901644,
+      "cost": 0.004205966666660288,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9693477521057607,
+      "cost": 0.0008928333333434088,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "massive/audio_volume",
+    "task": "retr",
+    "modality": "text",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.1759798384048781,
+      "cost": 0.0015826666666782785,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9794668448901644,
+      "cost": 0.004205966666660288,
+      "n": 3
+     },
+     "lc": {
+      "err": 0.9693477521057607,
+      "cost": 0.0008928333333434088,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": false,
+    "dom_both": false
+   },
+   {
+    "condition": "msrvtt/ad",
+    "task": "retr",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.937075868287316,
+      "cost": 0.014075716666667404,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9689647766323025,
+      "cost": 0.014455633333331738,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "msrvtt/ad",
+    "task": "retr",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.9492446992446992,
+      "cost": 0.010379499999999098,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9689647766323025,
+      "cost": 0.014455633333331738,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "msrvtt/cooking",
+    "task": "retr",
+    "modality": "video",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.7033993670062175,
+      "cost": 0.007511999999991303,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9495880088282003,
+      "cost": 0.011941550000007814,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "msrvtt/cooking",
+    "task": "retr",
+    "modality": "video",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.7406287981457785,
+      "cost": 0.00658254999999978,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9495880088282003,
+      "cost": 0.011941550000007814,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "places/ice_rink",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.625350093505987,
+      "cost": 0.010735500000000306,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9907262529918194,
+      "cost": 0.012896499999991798,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "places/ice_rink",
+    "task": "retr",
+    "modality": "image",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.6647122116289366,
+      "cost": 0.005141983333336005,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9907262529918194,
+      "cost": 0.012896499999991798,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/fwd_bwd",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.21865226335166546,
+      "cost": 0.07496279999999918,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9572999591586951,
+      "cost": 0.1675711999999976,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/fwd_bwd",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.9456521739130435,
+      "cost": 0.06844093333334438,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9572999591586951,
+      "cost": 0.1675711999999976,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/stop",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.5550873423408939,
+      "cost": 0.14634840000001267,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9519776215793826,
+      "cost": 0.16054626666667104,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "speech/stop",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.5479853263427185,
+      "cost": 0.06634719999998613,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9519776215793826,
+      "cost": 0.16054626666667104,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/gunshot",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.7767887205387205,
+      "cost": 0.20710826666667495,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9668431263587883,
+      "cost": 0.21493279999999496,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/gunshot",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.3590078559724075,
+      "cost": 0.10557453333332963,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9668431263587883,
+      "cost": 0.21493279999999496,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/siren",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe",
+    "metrics": {
+     "uqe": {
+      "err": 0.5657039423956717,
+      "cost": 0.20335266666666976,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9103174320565625,
+      "cost": 0.21784426666665505,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   },
+   {
+    "condition": "urban/siren",
+    "task": "retr",
+    "modality": "audio",
+    "uqe": "uqe_b16",
+    "metrics": {
+     "uqe_b16": {
+      "err": 0.700709219858156,
+      "cost": 0.13288986666667787,
+      "n": 3
+     },
+     "udf": {
+      "err": 0.9103174320565625,
+      "cost": 0.21784426666665505,
+      "n": 3
+     }
+    },
+    "dom_udf": true,
+    "dom_lc": null,
+    "dom_both": null
+   }
+  ]
+ },
+ "exploratory_analyses": [
+  "the main suite of 61 cells over seven oracles (run_oracle_sweep.py, run_debias.py, run_bias_ci.py); the registered oracles are gpt-5.4-nano and gpt-audio-mini, with a gpt-5.5 + Haiku sensitivity subset",
+  "the gold-anchor analyses, PPI and PPI++ (run_debias.py, run_anchor_*.py)",
+  "WSR betting intervals (run_lambda_wsr.py)",
+  "the simultaneous group-by band (run_groupby_band.py, run_gband_*.py)",
+  "the retrieval interval (run_retrieval_ppi.py)",
+  "the larger pools at native prevalence (run_largepool.py, reanalyze_largepool*.py)",
+  "the two-phase estimator on a sampled pool (run_sampledpool.py)",
+  "the paraphrase and few-shot prompt ablations (run_prompt_ablations.py)",
+  "the decline and unparseable re-scoring (run_decline_rates.py)",
+  "the cell-level coverage summaries (run_cell_coverage.py)",
+  "the engine with a nested gold anchor (run_engine_anchor.py)",
+  "the reasoning-on oracle control, run 2026-11-03 (run_reasoning_control.py)"
+ ]
+}

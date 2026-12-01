@@ -1,0 +1,70 @@
+{
+ "amazon/broken": {
+  "N": 853938,
+  "cstar": 114406
+ },
+ "amazon/onestar_giftcard": {
+  "N": 853938,
+  "cstar": 12326
+ },
+ "civil_comments/threat": {
+  "N": 1804874,
+  "cstar": 4280
+ },
+ "civil_comments/toxic": {
+  "N": 1804874,
+  "cstar": 144334
+ },
+ "clinc/cancel": {
+  "N": 15250,
+  "cstar": 300
+ },
+ "coco/traffic_light": {
+  "N": 5000,
+  "cstar": 191
+ },
+ "goemotions/fear": {
+  "N": 43410,
+  "cstar": 726
+ },
+ "inat/fungus_retr": {
+  "N": 100000,
+  "cstar": 3410
+ },
+ "inat/insect": {
+  "N": 100000,
+  "cstar": 25260
+ },
+ "k400/guitar": {
+  "N": 19906,
+  "cstar": 200
+ },
+ "massive/audio_volume": {
+  "N": 11514,
+  "cstar": 290
+ },
+ "msrvtt/cooking": {
+  "N": 10000,
+  "cstar": 342
+ },
+ "places/ice_rink": {
+  "N": 36500,
+  "cstar": 200
+ },
+ "speech/fwd_bwd": {
+  "N": 84848,
+  "cstar": 2602
+ },
+ "speech/stop": {
+  "N": 84848,
+  "cstar": 3111
+ },
+ "urban/gunshot": {
+  "N": 8732,
+  "cstar": 374
+ },
+ "urban/siren": {
+  "N": 8732,
+  "cstar": 929
+ }
+}

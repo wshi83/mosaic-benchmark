@@ -1,0 +1,16 @@
+{"condition": "cremad_emotion", "G": 6, "N": 283, "n": 50, "maxstat_cov": 0.9125, "wsr_cov": 1.0, "maxstat_width": 81.51773831660034, "wsr_width": 134.39275389538136, "ellipsoid_ratio": 1.3602650076167826}
+{"condition": "cremad_emotion", "G": 6, "N": 283, "n": 100, "maxstat_cov": 0.985, "wsr_cov": 1.0, "maxstat_width": 60.45241093406191, "wsr_width": 81.47580968280465, "ellipsoid_ratio": 1.3604378411114777}
+{"condition": "cremad_emotion", "G": 6, "N": 283, "n": 150, "maxstat_cov": 0.995, "wsr_cov": 1.0, "maxstat_width": 50.030057408624, "wsr_width": 51.70498191430164, "ellipsoid_ratio": 1.3608274627611479}
+{"condition": "cremad_emotion", "G": 6, "N": 283, "n": 200, "maxstat_cov": 1.0, "wsr_cov": 0.995, "maxstat_width": 43.84755477999598, "wsr_width": 34.76277824151362, "ellipsoid_ratio": 1.3609848838053622}
+{"condition": "clinc_domain", "G": 11, "N": 495, "n": 50, "maxstat_cov": 0.91, "wsr_cov": 1.0, "maxstat_width": 83.07706334673752, "wsr_width": 212.1967863105169, "ellipsoid_ratio": 1.58151466433606}
+{"condition": "clinc_domain", "G": 11, "N": 495, "n": 100, "maxstat_cov": 0.99, "wsr_cov": 1.0, "maxstat_width": 69.10152302665506, "wsr_width": 124.26053877674853, "ellipsoid_ratio": 1.5785570040655776}
+{"condition": "clinc_domain", "G": 11, "N": 495, "n": 150, "maxstat_cov": 0.995, "wsr_cov": 1.0, "maxstat_width": 61.40599973842569, "wsr_width": 94.77745902261341, "ellipsoid_ratio": 1.5768556555992328}
+{"condition": "clinc_domain", "G": 11, "N": 495, "n": 200, "maxstat_cov": 0.9975, "wsr_cov": 1.0, "maxstat_width": 56.584561364571535, "wsr_width": 72.4882687054181, "ellipsoid_ratio": 1.576284346109849}
+{"condition": "coco_super", "G": 13, "N": 338, "n": 50, "maxstat_cov": 0.9125, "wsr_cov": 1.0, "maxstat_width": 67.94698538234591, "wsr_width": 142.53686143572583, "ellipsoid_ratio": 1.6505955021411873}
+{"condition": "coco_super", "G": 13, "N": 338, "n": 100, "maxstat_cov": 0.985, "wsr_cov": 1.0, "maxstat_width": 56.384511649485894, "wsr_width": 80.42237896494143, "ellipsoid_ratio": 1.648604322390487}
+{"condition": "coco_super", "G": 13, "N": 338, "n": 150, "maxstat_cov": 0.995, "wsr_cov": 1.0, "maxstat_width": 50.45298268016549, "wsr_width": 59.73207332734043, "ellipsoid_ratio": 1.6488422070166913}
+{"condition": "coco_super", "G": 13, "N": 338, "n": 200, "maxstat_cov": 1.0, "wsr_cov": 1.0, "maxstat_width": 46.62022667227652, "wsr_width": 45.668666688069855, "ellipsoid_ratio": 1.6482647317719472}
+{"condition": "massive_scenario", "G": 18, "N": 486, "n": 50, "maxstat_cov": 0.94, "wsr_cov": 1.0, "maxstat_width": 52.49287230474225, "wsr_width": 202.84031719532538, "ellipsoid_ratio": 1.812457318586152}
+{"condition": "massive_scenario", "G": 18, "N": 486, "n": 100, "maxstat_cov": 0.995, "wsr_cov": 1.0, "maxstat_width": 46.90719699515373, "wsr_width": 108.62045909849763, "ellipsoid_ratio": 1.81011986341112}
+{"condition": "massive_scenario", "G": 18, "N": 486, "n": 150, "maxstat_cov": 0.9975, "wsr_cov": 1.0, "maxstat_width": 43.49176083766942, "wsr_width": 78.24883973288833, "ellipsoid_ratio": 1.8080874677027796}
+{"condition": "massive_scenario", "G": 18, "N": 486, "n": 200, "maxstat_cov": 1.0, "wsr_cov": 1.0, "maxstat_width": 41.23132853162354, "wsr_width": 63.20482354850674, "ellipsoid_ratio": 1.8085310121358287}

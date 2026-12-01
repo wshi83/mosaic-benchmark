@@ -1,0 +1,41 @@
+[project]
+name = "mosaic-benchmark"
+version = "1.0.0"
+description = "MOSAIC: a multimodal benchmark of the oracle-label gap in semantic query engines, with gold-anchor calibration"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Wenqi Shi", email = "shi.w@wustl.edu" }]
+requires-python = ">=3.11"
+# Everything needed to run the tests and regenerate the tables and figures, pinned to the
+# versions that produced the tracked ones (environment.yml pins the same set).
+dependencies = [
+    "numpy==2.4.6", "pandas==3.0.5", "pyarrow==25.0.1", "scipy==1.17.1",
+    "scikit-learn==1.9.1", "faiss-cpu==1.15.0", "POT==0.9.7.post1", "ply==3.11",
+    "aiohttp==3.14.3", "tqdm==4.70.1", "matplotlib==3.11.2", "pillow==12.3.0",
+]
+
+# Extras: the test runner with the linter, and the dataset downloads. New oracle calls,
+# embeddings, LOTUS and the audio/video pipelines need requirements-media.txt in a separate
+# environment, because lotus-ai and laion_clap require numpy<2 and pandas<3.
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "ruff==0.16.7"]
+download = ["huggingface_hub==1.19.0"]
+
+[tool.setuptools.packages.find]
+include = ["mosaic*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "D"]
+ignore = ["E501", "E741"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"mosaic/uql/parser.py" = ["D"]      # ply reads the grammar from the rule docstrings
+"experiments/**" = ["D103"]
+"tests/**" = ["D1"]

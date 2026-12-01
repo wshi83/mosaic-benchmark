@@ -1,0 +1,12 @@
+{"method": "naive", "n": 25, "decision_acc": 0.6516393442622951}
+{"method": "naive", "n": 50, "decision_acc": 0.6516393442622951}
+{"method": "naive", "n": 100, "decision_acc": 0.6516393442622951}
+{"method": "naive", "n": 200, "decision_acc": 0.6516393442622951}
+{"method": "classical", "n": 25, "decision_acc": 0.709344262295082}
+{"method": "classical", "n": 50, "decision_acc": 0.8117213114754098}
+{"method": "classical", "n": 100, "decision_acc": 0.8798155737704918}
+{"method": "classical", "n": 200, "decision_acc": 0.9445286885245902}
+{"method": "ppipp", "n": 25, "decision_acc": 0.7980532786885246}
+{"method": "ppipp", "n": 50, "decision_acc": 0.8720081967213115}
+{"method": "ppipp", "n": 100, "decision_acc": 0.9236475409836066}
+{"method": "ppipp", "n": 200, "decision_acc": 0.9589344262295082}

@@ -1,0 +1,28 @@
+# credentials
+.env
+
+# datasets, embeddings and other large files that the scripts regenerate
+/data/
+embeddings/
+*.npy
+*.parquet
+
+# tables and figures written by the scripts
+/outputs/
+
+# response cache and cost log (release assets)
+results/*.sqlite
+results/*.sqlite.gz
+results/*.sqlite-journal
+results/*.sqlite-wal
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+*.log
+.DS_Store

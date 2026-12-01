@@ -1,0 +1,26 @@
+# Environment for the tests and for regenerating every table and figure (Python 3.11).
+#   conda env create -f environment.yml && conda activate mosaic && pip install -e . --no-deps
+# New oracle calls, embeddings, LOTUS and the audio/video pipelines need
+# requirements-media.txt in a separate environment (see docs/reproducing.md).
+name: mosaic
+channels:
+  - defaults
+dependencies:
+  - python=3.11.16
+  - pip=26.2.1
+  - sqlite=3.53.4
+  - pip:
+      - numpy==2.4.6
+      - pandas==3.0.5
+      - pyarrow==25.0.1
+      - scipy==1.17.1
+      - scikit-learn==1.9.1
+      - faiss-cpu==1.15.0
+      - POT==0.9.7.post1
+      - ply==3.11
+      - aiohttp==3.14.3
+      - tqdm==4.70.1
+      - matplotlib==3.11.2
+      - pillow==12.3.0
+      - pytest==9.1.1
+      - ruff==0.16.7

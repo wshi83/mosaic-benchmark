@@ -1,0 +1,94 @@
+{
+ "massive": {
+  "n_rows": 11514
+ },
+ "condition_checks": [
+  {
+   "dataset": "civil_comments",
+   "condition": "toxicity>=0.5 (prereg 8.0%)",
+   "positives": 144334,
+   "rate": 0.0799690172277954
+  },
+  {
+   "dataset": "civil_comments",
+   "condition": "toxicity>=0.8 (prereg 1.7%)",
+   "positives": 30831,
+   "rate": 0.017082078859798525
+  },
+  {
+   "dataset": "civil_comments",
+   "condition": "threat>=0.5 (prereg 0.24%)",
+   "positives": 4280,
+   "rate": 0.0023713566708811807
+  },
+  {
+   "dataset": "amazon_reviews",
+   "condition": "rating<=2 (prereg 13-15%)",
+   "positives": 159313,
+   "rate": 0.18656272469429866
+  },
+  {
+   "dataset": "amazon_reviews",
+   "condition": "rating=1 Gift_Cards (prereg 2-4%)",
+   "positives": 12326,
+   "rate": 0.014434303192971855
+  },
+  {
+   "dataset": "go_emotions",
+   "condition": "gratitude (prereg 6.1%)",
+   "positives": 2662,
+   "rate": 0.061322275973278044
+  },
+  {
+   "dataset": "go_emotions",
+   "condition": "grief (prereg 0.18%)",
+   "positives": 77,
+   "rate": 0.0017737848422022576
+  },
+  {
+   "dataset": "clinc150",
+   "condition": "travel domain (prereg 9.8%)",
+   "positives": 1500,
+   "rate": 0.09836065573770492
+  },
+  {
+   "dataset": "clinc150",
+   "condition": "oos (prereg 1.64%)",
+   "positives": 250,
+   "rate": 0.01639344262295082
+  },
+  {
+   "dataset": "massive",
+   "condition": "calendar_set (prereg 7.0%)",
+   "positives": 810,
+   "rate": 0.07034914017717561
+  },
+  {
+   "dataset": "massive",
+   "condition": "cooking_query (prereg 0.035%)",
+   "positives": 4,
+   "rate": 0.0003474031613687685
+  }
+ ],
+ "places365": {
+  "n_rows": 36500
+ },
+ "speech_commands": {
+  "n_rows": 84848
+ },
+ "urbansound8k": {
+  "n_rows": 8732
+ },
+ "cremad": {
+  "n_rows": 7442
+ },
+ "msrvtt": {
+  "n_rows": 10000
+ },
+ "kinetics400": {
+  "n_rows": 19906
+ },
+ "inat2021": {
+  "n_rows": 100000
+ }
+}

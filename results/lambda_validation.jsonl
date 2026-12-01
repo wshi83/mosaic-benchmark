@@ -1,0 +1,3 @@
+{"lambda_mode": "same", "coverage": 0.9423497267759563, "cells_x_reps": 18300}
+{"lambda_mode": "split", "coverage": 0.9396174863387978, "cells_x_reps": 18300}
+{"lambda_mode": "fixed", "coverage": 0.946120218579235, "cells_x_reps": 18300}

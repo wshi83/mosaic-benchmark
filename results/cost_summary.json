@@ -1,0 +1,1136 @@
+{
+ "source": "results/ledger.sqlite (read-only)",
+ "generated_by": "experiments/make_cost_summary.py",
+ "partition_rule": {
+  "uqe_reproduction": "agg|retr|groupby/{imdb,abcd,airdialog,clevr}/*, probe/clevr/*, probe2/*, probe3/*, embed/{imdb,abcd,airdialog,clevr}",
+  "mosaic": "all other tags except control/*, logged before 2026-11-01",
+  "control": "control/*",
+  "later_reruns": "all other rows logged on or after 2026-11-01",
+  "ledger_total": "all rows"
+ },
+ "mosaic_plus_reproduction_cost_usd": 168.791558,
+ "partitions": {
+  "ledger_total": {
+   "cost_usd": 177.138414,
+   "paid_calls": 230889,
+   "logged_rows": 294892,
+   "cache_replays": 64003,
+   "input_tokens": 274534771,
+   "output_tokens": 5734698,
+   "paid_ts_min": {
+    "local": "2026-06-11T17:57:53-05:00",
+    "utc": "2026-06-11T22:57:53+00:00"
+   },
+   "paid_ts_max": {
+    "local": "2026-11-03T13:35:14-06:00",
+    "utc": "2026-11-03T19:35:14+00:00"
+   },
+   "logged_ts_min": {
+    "local": "2026-06-11T17:57:53-05:00",
+    "utc": "2026-06-11T22:57:53+00:00"
+   },
+   "logged_ts_max": {
+    "local": "2026-11-03T13:35:45-06:00",
+    "utc": "2026-11-03T19:35:45+00:00"
+   },
+   "by_model": {
+    "gpt-5.5": {
+     "cost_usd": 106.65323,
+     "paid_calls": 55680,
+     "logged_rows": 67163,
+     "cache_replays": 11483,
+     "input_tokens": 17455137,
+     "output_tokens": 1439172,
+     "paid_ts_min": {
+      "local": "2026-06-11T18:25:15-05:00",
+      "utc": "2026-06-11T23:25:15+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:22:37-06:00",
+      "utc": "2026-11-03T19:22:37+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T18:25:15-05:00",
+      "utc": "2026-06-11T23:25:15+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:22:37-06:00",
+      "utc": "2026-11-03T19:22:37+00:00"
+     }
+    },
+    "text-embedding-3-large": {
+     "cost_usd": 29.783351,
+     "paid_calls": 6191,
+     "logged_rows": 6191,
+     "cache_replays": 0,
+     "input_tokens": 229102697,
+     "output_tokens": 0,
+     "paid_ts_min": {
+      "local": "2026-06-11T17:57:53-05:00",
+      "utc": "2026-06-11T22:57:53+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T12:57:25-05:00",
+      "utc": "2026-06-13T17:57:25+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T17:57:53-05:00",
+      "utc": "2026-06-11T22:57:53+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T12:57:25-05:00",
+      "utc": "2026-06-13T17:57:25+00:00"
+     }
+    },
+    "gpt-audio-mini": {
+     "cost_usd": 22.873658,
+     "paid_calls": 23413,
+     "logged_rows": 34945,
+     "cache_replays": 11532,
+     "input_tokens": 2937387,
+     "output_tokens": 974414,
+     "paid_ts_min": {
+      "local": "2026-06-12T18:51:53-05:00",
+      "utc": "2026-06-12T23:51:53+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-14T13:22:41-05:00",
+      "utc": "2026-06-14T18:22:41+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T18:51:53-05:00",
+      "utc": "2026-06-12T23:51:53+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-14T13:22:41-05:00",
+      "utc": "2026-06-14T18:22:41+00:00"
+     }
+    },
+    "claude-opus-4-8": {
+     "cost_usd": 8.867965,
+     "paid_calls": 7043,
+     "logged_rows": 7060,
+     "cache_replays": 17,
+     "input_tokens": 695806,
+     "output_tokens": 216033,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:08:25-05:00",
+      "utc": "2026-06-13T19:08:25+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:26:18-06:00",
+      "utc": "2026-11-03T19:26:18+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:08:25-05:00",
+      "utc": "2026-06-13T19:08:25+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:26:18-06:00",
+      "utc": "2026-11-03T19:26:18+00:00"
+     }
+    },
+    "gpt-5.4-nano": {
+     "cost_usd": 5.460628,
+     "paid_calls": 121367,
+     "logged_rows": 162322,
+     "cache_replays": 40955,
+     "input_tokens": 23090110,
+     "output_tokens": 2806134,
+     "paid_ts_min": {
+      "local": "2026-06-12T15:23:11-05:00",
+      "utc": "2026-06-12T20:23:11+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:35:14-06:00",
+      "utc": "2026-11-03T19:35:14+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T15:23:11-05:00",
+      "utc": "2026-06-12T20:23:11+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:35:45-06:00",
+      "utc": "2026-11-03T19:35:45+00:00"
+     }
+    },
+    "claude-haiku-4-5": {
+     "cost_usd": 1.749167,
+     "paid_calls": 7145,
+     "logged_rows": 7151,
+     "cache_replays": 6,
+     "input_tokens": 563187,
+     "output_tokens": 237366,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:08:21-05:00",
+      "utc": "2026-06-13T19:08:21+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T20:56:02-05:00",
+      "utc": "2026-06-14T01:56:02+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:08:21-05:00",
+      "utc": "2026-06-13T19:08:21+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T20:56:02-05:00",
+      "utc": "2026-06-14T01:56:02+00:00"
+     }
+    },
+    "claude-sonnet-4-6": {
+     "cost_usd": 1.300275,
+     "paid_calls": 4225,
+     "logged_rows": 4230,
+     "cache_replays": 5,
+     "input_tokens": 306770,
+     "output_tokens": 25417,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:11:42-05:00",
+      "utc": "2026-06-13T19:11:42+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T19:40:22-05:00",
+      "utc": "2026-06-14T00:40:22+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:11:42-05:00",
+      "utc": "2026-06-13T19:11:42+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T19:40:22-05:00",
+      "utc": "2026-06-14T00:40:22+00:00"
+     }
+    },
+    "gpt-5.4-mini": {
+     "cost_usd": 0.450139,
+     "paid_calls": 5825,
+     "logged_rows": 5830,
+     "cache_replays": 5,
+     "input_tokens": 383677,
+     "output_tokens": 36162,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:11:41-05:00",
+      "utc": "2026-06-13T19:11:41+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T19:40:20-05:00",
+      "utc": "2026-06-14T00:40:20+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:11:41-05:00",
+      "utc": "2026-06-13T19:11:41+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T19:40:20-05:00",
+      "utc": "2026-06-14T00:40:20+00:00"
+     }
+    }
+   }
+  },
+  "uqe_reproduction": {
+   "cost_usd": 107.412759,
+   "paid_calls": 43964,
+   "logged_rows": 55410,
+   "cache_replays": 11446,
+   "input_tokens": 90785656,
+   "output_tokens": 1306251,
+   "paid_ts_min": {
+    "local": "2026-06-11T17:57:53-05:00",
+    "utc": "2026-06-11T22:57:53+00:00"
+   },
+   "paid_ts_max": {
+    "local": "2026-06-12T10:18:14-05:00",
+    "utc": "2026-06-12T15:18:14+00:00"
+   },
+   "logged_ts_min": {
+    "local": "2026-06-11T17:57:53-05:00",
+    "utc": "2026-06-11T22:57:53+00:00"
+   },
+   "logged_ts_max": {
+    "local": "2026-06-12T10:18:14-05:00",
+    "utc": "2026-06-12T15:18:14+00:00"
+   },
+   "by_model": {
+    "gpt-5.5": {
+     "cost_usd": 97.75157,
+     "paid_calls": 43118,
+     "logged_rows": 54564,
+     "cache_replays": 11446,
+     "input_tokens": 16468814,
+     "output_tokens": 1306251,
+     "paid_ts_min": {
+      "local": "2026-06-11T18:25:15-05:00",
+      "utc": "2026-06-11T23:25:15+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-12T10:18:14-05:00",
+      "utc": "2026-06-12T15:18:14+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T18:25:15-05:00",
+      "utc": "2026-06-11T23:25:15+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-12T10:18:14-05:00",
+      "utc": "2026-06-12T15:18:14+00:00"
+     }
+    },
+    "text-embedding-3-large": {
+     "cost_usd": 9.661189,
+     "paid_calls": 846,
+     "logged_rows": 846,
+     "cache_replays": 0,
+     "input_tokens": 74316842,
+     "output_tokens": 0,
+     "paid_ts_min": {
+      "local": "2026-06-11T17:57:53-05:00",
+      "utc": "2026-06-11T22:57:53+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-11T20:00:19-05:00",
+      "utc": "2026-06-12T01:00:19+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T17:57:53-05:00",
+      "utc": "2026-06-11T22:57:53+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-11T20:00:19-05:00",
+      "utc": "2026-06-12T01:00:19+00:00"
+     }
+    }
+   },
+   "by_tag_prefix": {
+    "agg": {
+     "cost_usd": 63.477255,
+     "paid_calls": 29181,
+     "logged_rows": 36560,
+     "cache_replays": 7379,
+     "input_tokens": 10574585,
+     "output_tokens": 872101,
+     "paid_ts_min": {
+      "local": "2026-06-11T18:25:15-05:00",
+      "utc": "2026-06-11T23:25:15+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-12T09:46:33-05:00",
+      "utc": "2026-06-12T14:46:33+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T18:25:15-05:00",
+      "utc": "2026-06-11T23:25:15+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-12T09:46:33-05:00",
+      "utc": "2026-06-12T14:46:33+00:00"
+     }
+    },
+    "embed": {
+     "cost_usd": 9.661163,
+     "paid_calls": 837,
+     "logged_rows": 837,
+     "cache_replays": 0,
+     "input_tokens": 74316640,
+     "output_tokens": 0,
+     "paid_ts_min": {
+      "local": "2026-06-11T17:57:53-05:00",
+      "utc": "2026-06-11T22:57:53+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-11T18:25:57-05:00",
+      "utc": "2026-06-11T23:25:57+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T17:57:53-05:00",
+      "utc": "2026-06-11T22:57:53+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-11T18:25:57-05:00",
+      "utc": "2026-06-11T23:25:57+00:00"
+     }
+    },
+    "groupby": {
+     "cost_usd": 6.48336,
+     "paid_calls": 1560,
+     "logged_rows": 3096,
+     "cache_replays": 1536,
+     "input_tokens": 1649893,
+     "output_tokens": 42808,
+     "paid_ts_min": {
+      "local": "2026-06-11T20:27:25-05:00",
+      "utc": "2026-06-12T01:27:25+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-12T10:18:14-05:00",
+      "utc": "2026-06-12T15:18:14+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T20:27:21-05:00",
+      "utc": "2026-06-12T01:27:21+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-12T10:18:14-05:00",
+      "utc": "2026-06-12T15:18:14+00:00"
+     }
+    },
+    "probe": {
+     "cost_usd": 0.38757,
+     "paid_calls": 234,
+     "logged_rows": 240,
+     "cache_replays": 6,
+     "input_tokens": 13680,
+     "output_tokens": 10732,
+     "paid_ts_min": {
+      "local": "2026-06-11T23:06:15-05:00",
+      "utc": "2026-06-12T04:06:15+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-11T23:07:35-05:00",
+      "utc": "2026-06-12T04:07:35+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T23:06:13-05:00",
+      "utc": "2026-06-12T04:06:13+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-11T23:07:35-05:00",
+      "utc": "2026-06-12T04:07:35+00:00"
+     }
+    },
+    "probe2": {
+     "cost_usd": 0.20517,
+     "paid_calls": 78,
+     "logged_rows": 80,
+     "cache_replays": 2,
+     "input_tokens": 4560,
+     "output_tokens": 6393,
+     "paid_ts_min": {
+      "local": "2026-06-11T23:11:55-05:00",
+      "utc": "2026-06-12T04:11:55+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-11T23:12:25-05:00",
+      "utc": "2026-06-12T04:12:25+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T23:11:53-05:00",
+      "utc": "2026-06-12T04:11:53+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-11T23:12:25-05:00",
+      "utc": "2026-06-12T04:12:25+00:00"
+     }
+    },
+    "probe3": {
+     "cost_usd": 0.15228,
+     "paid_calls": 70,
+     "logged_rows": 70,
+     "cache_replays": 0,
+     "input_tokens": 3990,
+     "output_tokens": 4411,
+     "paid_ts_min": {
+      "local": "2026-06-11T23:12:57-05:00",
+      "utc": "2026-06-12T04:12:57+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-11T23:13:19-05:00",
+      "utc": "2026-06-12T04:13:19+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T23:12:57-05:00",
+      "utc": "2026-06-12T04:12:57+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-11T23:13:19-05:00",
+      "utc": "2026-06-12T04:13:19+00:00"
+     }
+    },
+    "retr": {
+     "cost_usd": 27.045961,
+     "paid_calls": 12004,
+     "logged_rows": 14527,
+     "cache_replays": 2523,
+     "input_tokens": 4222308,
+     "output_tokens": 369806,
+     "paid_ts_min": {
+      "local": "2026-06-11T18:26:53-05:00",
+      "utc": "2026-06-11T23:26:53+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-12T10:13:28-05:00",
+      "utc": "2026-06-12T15:13:28+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-11T18:26:53-05:00",
+      "utc": "2026-06-11T23:26:53+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-12T10:13:28-05:00",
+      "utc": "2026-06-12T15:13:28+00:00"
+     }
+    }
+   }
+  },
+  "mosaic": {
+   "cost_usd": 61.378799,
+   "paid_calls": 183300,
+   "logged_rows": 233790,
+   "cache_replays": 50490,
+   "input_tokens": 183198328,
+   "output_tokens": 4123840,
+   "paid_ts_min": {
+    "local": "2026-06-12T14:39:07-05:00",
+    "utc": "2026-06-12T19:39:07+00:00"
+   },
+   "paid_ts_max": {
+    "local": "2026-06-14T13:22:41-05:00",
+    "utc": "2026-06-14T18:22:41+00:00"
+   },
+   "logged_ts_min": {
+    "local": "2026-06-12T14:39:07-05:00",
+    "utc": "2026-06-12T19:39:07+00:00"
+   },
+   "logged_ts_max": {
+    "local": "2026-07-08T18:48:51-05:00",
+    "utc": "2026-07-08T23:48:51+00:00"
+   },
+   "by_model": {
+    "gpt-audio-mini": {
+     "cost_usd": 22.873658,
+     "paid_calls": 23413,
+     "logged_rows": 34945,
+     "cache_replays": 11532,
+     "input_tokens": 2937387,
+     "output_tokens": 974414,
+     "paid_ts_min": {
+      "local": "2026-06-12T18:51:53-05:00",
+      "utc": "2026-06-12T23:51:53+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-14T13:22:41-05:00",
+      "utc": "2026-06-14T18:22:41+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T18:51:53-05:00",
+      "utc": "2026-06-12T23:51:53+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-14T13:22:41-05:00",
+      "utc": "2026-06-14T18:22:41+00:00"
+     }
+    },
+    "text-embedding-3-large": {
+     "cost_usd": 20.122161,
+     "paid_calls": 5345,
+     "logged_rows": 5345,
+     "cache_replays": 0,
+     "input_tokens": 154785855,
+     "output_tokens": 0,
+     "paid_ts_min": {
+      "local": "2026-06-12T14:39:07-05:00",
+      "utc": "2026-06-12T19:39:07+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T12:57:25-05:00",
+      "utc": "2026-06-13T17:57:25+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T14:39:07-05:00",
+      "utc": "2026-06-12T19:39:07+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T12:57:25-05:00",
+      "utc": "2026-06-13T17:57:25+00:00"
+     }
+    },
+    "gpt-5.5": {
+     "cost_usd": 6.238655,
+     "paid_calls": 11358,
+     "logged_rows": 11391,
+     "cache_replays": 33,
+     "input_tokens": 862929,
+     "output_tokens": 64630,
+     "paid_ts_min": {
+      "local": "2026-06-13T13:08:42-05:00",
+      "utc": "2026-06-13T18:08:42+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T20:56:04-05:00",
+      "utc": "2026-06-14T01:56:04+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T13:08:42-05:00",
+      "utc": "2026-06-13T18:08:42+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T20:56:04-05:00",
+      "utc": "2026-06-14T01:56:04+00:00"
+     }
+    },
+    "gpt-5.4-nano": {
+     "cost_usd": 5.393048,
+     "paid_calls": 120162,
+     "logged_rows": 159066,
+     "cache_replays": 38904,
+     "input_tokens": 22838935,
+     "output_tokens": 2759605,
+     "paid_ts_min": {
+      "local": "2026-06-12T15:23:11-05:00",
+      "utc": "2026-06-12T20:23:11+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-14T13:13:26-05:00",
+      "utc": "2026-06-14T18:13:26+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T15:23:11-05:00",
+      "utc": "2026-06-12T20:23:11+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-07-08T18:48:51-05:00",
+      "utc": "2026-07-08T23:48:51+00:00"
+     }
+    },
+    "claude-opus-4-8": {
+     "cost_usd": 3.251695,
+     "paid_calls": 5827,
+     "logged_rows": 5832,
+     "cache_replays": 5,
+     "input_tokens": 519588,
+     "output_tokens": 26246,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:08:25-05:00",
+      "utc": "2026-06-13T19:08:25+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T19:40:21-05:00",
+      "utc": "2026-06-14T00:40:21+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:08:25-05:00",
+      "utc": "2026-06-13T19:08:25+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T19:40:21-05:00",
+      "utc": "2026-06-14T00:40:21+00:00"
+     }
+    },
+    "claude-haiku-4-5": {
+     "cost_usd": 1.749167,
+     "paid_calls": 7145,
+     "logged_rows": 7151,
+     "cache_replays": 6,
+     "input_tokens": 563187,
+     "output_tokens": 237366,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:08:21-05:00",
+      "utc": "2026-06-13T19:08:21+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T20:56:02-05:00",
+      "utc": "2026-06-14T01:56:02+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:08:21-05:00",
+      "utc": "2026-06-13T19:08:21+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T20:56:02-05:00",
+      "utc": "2026-06-14T01:56:02+00:00"
+     }
+    },
+    "claude-sonnet-4-6": {
+     "cost_usd": 1.300275,
+     "paid_calls": 4225,
+     "logged_rows": 4230,
+     "cache_replays": 5,
+     "input_tokens": 306770,
+     "output_tokens": 25417,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:11:42-05:00",
+      "utc": "2026-06-13T19:11:42+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T19:40:22-05:00",
+      "utc": "2026-06-14T00:40:22+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:11:42-05:00",
+      "utc": "2026-06-13T19:11:42+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T19:40:22-05:00",
+      "utc": "2026-06-14T00:40:22+00:00"
+     }
+    },
+    "gpt-5.4-mini": {
+     "cost_usd": 0.450139,
+     "paid_calls": 5825,
+     "logged_rows": 5830,
+     "cache_replays": 5,
+     "input_tokens": 383677,
+     "output_tokens": 36162,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:11:41-05:00",
+      "utc": "2026-06-13T19:11:41+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T19:40:20-05:00",
+      "utc": "2026-06-14T00:40:20+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:11:41-05:00",
+      "utc": "2026-06-13T19:11:41+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T19:40:20-05:00",
+      "utc": "2026-06-14T00:40:20+00:00"
+     }
+    }
+   },
+   "by_tag_prefix": {
+    "abl": {
+     "cost_usd": 0.106183,
+     "paid_calls": 3600,
+     "logged_rows": 9600,
+     "cache_replays": 6000,
+     "input_tokens": 1016712,
+     "output_tokens": 57504,
+     "paid_ts_min": {
+      "local": "2026-06-13T17:22:09-05:00",
+      "utc": "2026-06-13T22:22:09+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T17:27:34-05:00",
+      "utc": "2026-06-13T22:27:34+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T17:21:59-05:00",
+      "utc": "2026-06-13T22:21:59+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-07-08T18:48:51-05:00",
+      "utc": "2026-07-08T23:48:51+00:00"
+     }
+    },
+    "embed": {
+     "cost_usd": 20.108003,
+     "paid_calls": 5332,
+     "logged_rows": 5332,
+     "cache_replays": 0,
+     "input_tokens": 154676944,
+     "output_tokens": 0,
+     "paid_ts_min": {
+      "local": "2026-06-12T14:39:07-05:00",
+      "utc": "2026-06-12T19:39:07+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-12T15:19:35-05:00",
+      "utc": "2026-06-12T20:19:35+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T14:39:07-05:00",
+      "utc": "2026-06-12T19:39:07+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-12T15:19:35-05:00",
+      "utc": "2026-06-12T20:19:35+00:00"
+     }
+    },
+    "ext": {
+     "cost_usd": 26.026741,
+     "paid_calls": 116800,
+     "logged_rows": 155814,
+     "cache_replays": 39014,
+     "input_tokens": 18212567,
+     "output_tokens": 3446364,
+     "paid_ts_min": {
+      "local": "2026-06-12T15:23:11-05:00",
+      "utc": "2026-06-12T20:23:11+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T13:14:41-05:00",
+      "utc": "2026-06-13T18:14:41+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T15:23:11-05:00",
+      "utc": "2026-06-12T20:23:11+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T13:14:41-05:00",
+      "utc": "2026-06-13T18:14:41+00:00"
+     }
+    },
+    "gbband": {
+     "cost_usd": 1.557223,
+     "paid_calls": 4254,
+     "logged_rows": 4257,
+     "cache_replays": 3,
+     "input_tokens": 524739,
+     "output_tokens": 25761,
+     "paid_ts_min": {
+      "local": "2026-06-13T20:22:27-05:00",
+      "utc": "2026-06-14T01:22:27+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T20:56:04-05:00",
+      "utc": "2026-06-14T01:56:04+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T20:22:27-05:00",
+      "utc": "2026-06-14T01:22:27+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T20:56:04-05:00",
+      "utc": "2026-06-14T01:56:04+00:00"
+     }
+    },
+    "largepool": {
+     "cost_usd": 2.789627,
+     "paid_calls": 17925,
+     "logged_rows": 18060,
+     "cache_replays": 135,
+     "input_tokens": 1297747,
+     "output_tokens": 138263,
+     "paid_ts_min": {
+      "local": "2026-06-14T11:51:43-05:00",
+      "utc": "2026-06-14T16:51:43+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-14T13:22:41-05:00",
+      "utc": "2026-06-14T18:22:41+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-14T11:51:43-05:00",
+      "utc": "2026-06-14T16:51:43+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-14T13:22:41-05:00",
+      "utc": "2026-06-14T18:22:41+00:00"
+     }
+    },
+    "probe": {
+     "cost_usd": 0.003083,
+     "paid_calls": 102,
+     "logged_rows": 105,
+     "cache_replays": 3,
+     "input_tokens": 9212,
+     "output_tokens": 1039,
+     "paid_ts_min": {
+      "local": "2026-06-12T15:28:09-05:00",
+      "utc": "2026-06-12T20:28:09+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-12T15:28:23-05:00",
+      "utc": "2026-06-12T20:28:23+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-12T15:28:08-05:00",
+      "utc": "2026-06-12T20:28:08+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-12T15:28:23-05:00",
+      "utc": "2026-06-12T20:28:23+00:00"
+     }
+    },
+    "retrppi": {
+     "cost_usd": 0.040027,
+     "paid_calls": 2010,
+     "logged_rows": 5120,
+     "cache_replays": 3110,
+     "input_tokens": 316856,
+     "output_tokens": 30323,
+     "paid_ts_min": {
+      "local": "2026-06-13T22:34:33-05:00",
+      "utc": "2026-06-14T03:34:33+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-14T11:59:34-05:00",
+      "utc": "2026-06-14T16:59:34+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T22:34:33-05:00",
+      "utc": "2026-06-14T03:34:33+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-14T11:59:34-05:00",
+      "utc": "2026-06-14T16:59:34+00:00"
+     }
+    },
+    "smoke": {
+     "cost_usd": 0.001906,
+     "paid_calls": 8,
+     "logged_rows": 8,
+     "cache_replays": 0,
+     "input_tokens": 411,
+     "output_tokens": 46,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:08:19-05:00",
+      "utc": "2026-06-13T19:08:19+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T14:08:26-05:00",
+      "utc": "2026-06-13T19:08:26+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:08:19-05:00",
+      "utc": "2026-06-13T19:08:19+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T14:08:26-05:00",
+      "utc": "2026-06-13T19:08:26+00:00"
+     }
+    },
+    "sweep": {
+     "cost_usd": 10.638131,
+     "paid_calls": 33049,
+     "logged_rows": 33303,
+     "cache_replays": 254,
+     "input_tokens": 2429552,
+     "output_tokens": 411420,
+     "paid_ts_min": {
+      "local": "2026-06-13T14:10:37-05:00",
+      "utc": "2026-06-13T19:10:37+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T19:53:58-05:00",
+      "utc": "2026-06-14T00:53:58+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T14:10:37-05:00",
+      "utc": "2026-06-13T19:10:37+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T19:53:58-05:00",
+      "utc": "2026-06-14T00:53:58+00:00"
+     }
+    },
+    "uda": {
+     "cost_usd": 0.107875,
+     "paid_calls": 220,
+     "logged_rows": 2191,
+     "cache_replays": 1971,
+     "input_tokens": 4713588,
+     "output_tokens": 13120,
+     "paid_ts_min": {
+      "local": "2026-06-13T12:57:25-05:00",
+      "utc": "2026-06-13T17:57:25+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-06-13T12:58:01-05:00",
+      "utc": "2026-06-13T17:58:01+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-06-13T12:57:25-05:00",
+      "utc": "2026-06-13T17:57:25+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-06-13T12:58:12-05:00",
+      "utc": "2026-06-13T17:58:12+00:00"
+     }
+    }
+   }
+  },
+  "control": {
+   "cost_usd": 8.346837,
+   "paid_calls": 3624,
+   "logged_rows": 3644,
+   "cache_replays": 20,
+   "input_tokens": 423006,
+   "output_tokens": 292472,
+   "paid_ts_min": {
+    "local": "2026-11-03T13:07:21-06:00",
+    "utc": "2026-11-03T19:07:21+00:00"
+   },
+   "paid_ts_max": {
+    "local": "2026-11-03T13:26:18-06:00",
+    "utc": "2026-11-03T19:26:18+00:00"
+   },
+   "logged_ts_min": {
+    "local": "2026-11-03T13:07:21-06:00",
+    "utc": "2026-11-03T19:07:21+00:00"
+   },
+   "logged_ts_max": {
+    "local": "2026-11-03T13:26:18-06:00",
+    "utc": "2026-11-03T19:26:18+00:00"
+   },
+   "by_model": {
+    "claude-opus-4-8": {
+     "cost_usd": 5.61627,
+     "paid_calls": 1216,
+     "logged_rows": 1228,
+     "cache_replays": 12,
+     "input_tokens": 176218,
+     "output_tokens": 189787,
+     "paid_ts_min": {
+      "local": "2026-11-03T13:07:27-06:00",
+      "utc": "2026-11-03T19:07:27+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:26:18-06:00",
+      "utc": "2026-11-03T19:26:18+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-11-03T13:07:27-06:00",
+      "utc": "2026-11-03T19:07:27+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:26:18-06:00",
+      "utc": "2026-11-03T19:26:18+00:00"
+     }
+    },
+    "gpt-5.5": {
+     "cost_usd": 2.663005,
+     "paid_calls": 1204,
+     "logged_rows": 1208,
+     "cache_replays": 4,
+     "input_tokens": 123394,
+     "output_tokens": 68291,
+     "paid_ts_min": {
+      "local": "2026-11-03T13:07:24-06:00",
+      "utc": "2026-11-03T19:07:24+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:22:37-06:00",
+      "utc": "2026-11-03T19:22:37+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-11-03T13:07:24-06:00",
+      "utc": "2026-11-03T19:07:24+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:22:37-06:00",
+      "utc": "2026-11-03T19:22:37+00:00"
+     }
+    },
+    "gpt-5.4-nano": {
+     "cost_usd": 0.067562,
+     "paid_calls": 1204,
+     "logged_rows": 1208,
+     "cache_replays": 4,
+     "input_tokens": 123394,
+     "output_tokens": 34394,
+     "paid_ts_min": {
+      "local": "2026-11-03T13:07:21-06:00",
+      "utc": "2026-11-03T19:07:21+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:20:14-06:00",
+      "utc": "2026-11-03T19:20:14+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-11-03T13:07:21-06:00",
+      "utc": "2026-11-03T19:07:21+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:20:14-06:00",
+      "utc": "2026-11-03T19:20:14+00:00"
+     }
+    }
+   },
+   "by_tag_prefix": {
+    "control": {
+     "cost_usd": 8.346837,
+     "paid_calls": 3624,
+     "logged_rows": 3644,
+     "cache_replays": 20,
+     "input_tokens": 423006,
+     "output_tokens": 292472,
+     "paid_ts_min": {
+      "local": "2026-11-03T13:07:21-06:00",
+      "utc": "2026-11-03T19:07:21+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:26:18-06:00",
+      "utc": "2026-11-03T19:26:18+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-11-03T13:07:21-06:00",
+      "utc": "2026-11-03T19:07:21+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:26:18-06:00",
+      "utc": "2026-11-03T19:26:18+00:00"
+     }
+    }
+   }
+  },
+  "later_reruns": {
+   "cost_usd": 1.8e-05,
+   "paid_calls": 1,
+   "logged_rows": 2048,
+   "cache_replays": 2047,
+   "input_tokens": 127781,
+   "output_tokens": 12135,
+   "paid_ts_min": {
+    "local": "2026-11-03T13:35:14-06:00",
+    "utc": "2026-11-03T19:35:14+00:00"
+   },
+   "paid_ts_max": {
+    "local": "2026-11-03T13:35:14-06:00",
+    "utc": "2026-11-03T19:35:14+00:00"
+   },
+   "logged_ts_min": {
+    "local": "2026-11-03T13:34:26-06:00",
+    "utc": "2026-11-03T19:34:26+00:00"
+   },
+   "logged_ts_max": {
+    "local": "2026-11-03T13:35:45-06:00",
+    "utc": "2026-11-03T19:35:45+00:00"
+   },
+   "by_model": {
+    "gpt-5.4-nano": {
+     "cost_usd": 1.8e-05,
+     "paid_calls": 1,
+     "logged_rows": 2048,
+     "cache_replays": 2047,
+     "input_tokens": 127781,
+     "output_tokens": 12135,
+     "paid_ts_min": {
+      "local": "2026-11-03T13:35:14-06:00",
+      "utc": "2026-11-03T19:35:14+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:35:14-06:00",
+      "utc": "2026-11-03T19:35:14+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-11-03T13:34:26-06:00",
+      "utc": "2026-11-03T19:34:26+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:35:45-06:00",
+      "utc": "2026-11-03T19:35:45+00:00"
+     }
+    }
+   },
+   "by_tag_prefix": {
+    "retrppi": {
+     "cost_usd": 1.8e-05,
+     "paid_calls": 1,
+     "logged_rows": 2048,
+     "cache_replays": 2047,
+     "input_tokens": 127781,
+     "output_tokens": 12135,
+     "paid_ts_min": {
+      "local": "2026-11-03T13:35:14-06:00",
+      "utc": "2026-11-03T19:35:14+00:00"
+     },
+     "paid_ts_max": {
+      "local": "2026-11-03T13:35:14-06:00",
+      "utc": "2026-11-03T19:35:14+00:00"
+     },
+     "logged_ts_min": {
+      "local": "2026-11-03T13:34:26-06:00",
+      "utc": "2026-11-03T19:34:26+00:00"
+     },
+     "logged_ts_max": {
+      "local": "2026-11-03T13:35:45-06:00",
+      "utc": "2026-11-03T19:35:45+00:00"
+     }
+    }
+   }
+  }
+ }
+}

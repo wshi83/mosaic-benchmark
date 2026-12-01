@@ -1,0 +1,36 @@
+{"part": "lotus_certificate", "eps": 0.05, "n_runs": 30, "n_covered": 3, "gold_coverage": 0.1, "analytic_coverage": 0.06557377049180328, "median_lotus_relerr": 0.3523469313554392, "note": "band [est*(1-eps),est*(1+eps)] reconstructed by MOSAIC as an oracle-relative tolerance; LOTUS emits a point estimate only (no CI in the cache)."}
+{"part": "lotus_certificate", "eps": 0.1, "n_runs": 30, "n_covered": 5, "gold_coverage": 0.16666666666666666, "analytic_coverage": 0.13114754098360656, "median_lotus_relerr": 0.3523469313554392, "note": "band [est*(1-eps),est*(1+eps)] reconstructed by MOSAIC as an oracle-relative tolerance; LOTUS emits a point estimate only (no CI in the cache)."}
+{"part": "engine_arm", "budget": 16, "n": 2, "gold_coverage": 1.0, "note": "engine's OWN stratified-bootstrap ci95 vs the gold count (cached, measured)"}
+{"part": "engine_arm", "budget": 32, "n": 18, "gold_coverage": 0.3333333333333333, "note": "engine's OWN stratified-bootstrap ci95 vs the gold count (cached, measured)"}
+{"part": "engine_arm", "budget": 64, "n": 16, "gold_coverage": 0.4375, "note": "engine's OWN stratified-bootstrap ci95 vs the gold count (cached, measured)"}
+{"part": "engine_arm", "budget": 128, "n": 268, "gold_coverage": 0.35447761194029853, "note": "engine's OWN stratified-bootstrap ci95 vs the gold count (cached, measured)"}
+{"part": "engine_arm", "budget": 256, "n": 16, "gold_coverage": 0.0, "note": "engine's OWN stratified-bootstrap ci95 vs the gold count (cached, measured)"}
+{"part": "engine_arm", "budget": 512, "n": 16, "gold_coverage": 0.0, "note": "engine's OWN stratified-bootstrap ci95 vs the gold count (cached, measured)"}
+{"part": "engine_arm", "budget": 1024, "n": 16, "gold_coverage": 0.0, "note": "engine's OWN stratified-bootstrap ci95 vs the gold count (cached, measured)"}
+{"part": "engine_arm_overall", "n": 352, "gold_coverage": 0.3125}
+{"part": "naive_floor", "pool": "largepool", "n_cells_covered": 1, "n_cells": 5, "gold_coverage": 0.2, "note": "oracle-census naive CI (engine-style) vs gold count"}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 32, "method": "classical", "coverage": 0.8892, "width_frac": 0.23005580072945236, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 32, "method": "ppipp", "coverage": 0.9062, "width_frac": 0.16031468830293538, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 32, "method": "wsr", "coverage": 1.0, "width_frac": 0.5024128077629382, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 50, "method": "classical", "coverage": 0.921, "width_frac": 0.1876132980585387, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 50, "method": "ppipp", "coverage": 0.9076, "width_frac": 0.12920925996952268, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 50, "method": "wsr", "coverage": 1.0, "width_frac": 0.35617293080133605, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 100, "method": "classical", "coverage": 0.9364, "width_frac": 0.13359018092302868, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 100, "method": "ppipp", "coverage": 0.92, "width_frac": 0.0924117307236668, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 100, "method": "wsr", "coverage": 0.9992, "width_frac": 0.20835286569282038, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 200, "method": "classical", "coverage": 0.9356, "width_frac": 0.09292768137798248, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 200, "method": "ppipp", "coverage": 0.9386, "width_frac": 0.06495632666440486, "draws": 5000}
+{"part": "mosaic_arm", "pool": "largepool", "budget": 200, "method": "wsr", "coverage": 0.9926, "width_frac": 0.12662401327211956, "draws": 5000}
+{"part": "naive_floor", "pool": "oracle_sweep", "n_cells_covered": 7, "n_cells": 26, "gold_coverage": 0.2692307692307692, "note": "oracle-census naive CI (engine-style) vs gold count"}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 32, "method": "classical", "coverage": 0.9631538461538461, "width_frac": 0.29549206752549195, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 32, "method": "ppipp", "coverage": 0.9402307692307692, "width_frac": 0.2108162415756887, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 32, "method": "wsr", "coverage": 1.0, "width_frac": 0.6125925044946707, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 50, "method": "classical", "coverage": 0.9559615384615384, "width_frac": 0.22889662432765617, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 50, "method": "ppipp", "coverage": 0.9437307692307693, "width_frac": 0.16361717859561567, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 50, "method": "wsr", "coverage": 0.9998846153846154, "width_frac": 0.39355508486366175, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 100, "method": "classical", "coverage": 0.9436923076923077, "width_frac": 0.14928217764683133, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 100, "method": "ppipp", "coverage": 0.937923076923077, "width_frac": 0.1073184465404516, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 100, "method": "wsr", "coverage": 0.9971538461538462, "width_frac": 0.20252225696673892, "draws": 26000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 200, "method": "classical", "coverage": 0.9398333333333333, "width_frac": 0.08896413805145344, "draws": 24000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 200, "method": "ppipp", "coverage": 0.9382083333333333, "width_frac": 0.06420861657741056, "draws": 24000}
+{"part": "mosaic_arm", "pool": "oracle_sweep", "budget": 200, "method": "wsr", "coverage": 0.9902916666666667, "width_frac": 0.10565996765442387, "draws": 24000}

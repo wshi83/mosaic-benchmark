@@ -1,0 +1,16 @@
+{"condition": "amazon/dissatisfied", "modality": "text", "pool_n": 600, "pool_pos": 300, "pool_prev": 0.5, "native_prev": 0.18656272469429866, "full_N": 853938, "n_models": 6, "oracle_calls": 3594}
+{"condition": "civil_comments/threat", "modality": "text", "pool_n": 600, "pool_pos": 300, "pool_prev": 0.5, "native_prev": 0.0023713566708811807, "full_N": 1804874, "n_models": 6, "oracle_calls": 3593}
+{"condition": "civil_comments/toxic", "modality": "text", "pool_n": 600, "pool_pos": 300, "pool_prev": 0.5, "native_prev": 0.0799690172277954, "full_N": 1804874, "n_models": 6, "oracle_calls": 3590}
+{"condition": "clinc/travel", "modality": "text", "pool_n": 600, "pool_pos": 300, "pool_prev": 0.5, "native_prev": 0.09836065573770492, "full_N": 15250, "n_models": 6, "oracle_calls": 3592}
+{"condition": "coco/hair_drier", "modality": "image", "pool_n": 400, "pool_pos": 9, "pool_prev": 0.0225, "native_prev": 0.0018, "full_N": 5000, "n_models": 4, "oracle_calls": 1584}
+{"condition": "coco/person", "modality": "image", "pool_n": 400, "pool_pos": 200, "pool_prev": 0.5, "native_prev": 0.5386, "full_N": 5000, "n_models": 4, "oracle_calls": 1558}
+{"condition": "cremad/angry", "modality": "audio", "pool_n": 300, "pool_pos": 150, "pool_prev": 0.5, "native_prev": 0.1707874227358237, "full_N": 7442, "n_models": 1, "oracle_calls": 26}
+{"condition": "goemotions/gratitude", "modality": "text", "pool_n": 600, "pool_pos": 300, "pool_prev": 0.5, "native_prev": 0.061322275973278044, "full_N": 43410, "n_models": 6, "oracle_calls": 3597}
+{"condition": "goemotions/grief", "modality": "text", "pool_n": 600, "pool_pos": 77, "pool_prev": 0.12833333333333333, "native_prev": 0.0017737848422022576, "full_N": 43410, "n_models": 6, "oracle_calls": 3599}
+{"condition": "inat/bird", "modality": "image", "pool_n": 400, "pool_pos": 200, "pool_prev": 0.5, "native_prev": 0.1486, "full_N": 100000, "n_models": 4, "oracle_calls": 1581}
+{"condition": "k400/dancing", "modality": "video", "pool_n": 200, "pool_pos": 100, "pool_prev": 0.5, "native_prev": 0.03240229076660303, "full_N": 19906, "n_models": 1, "oracle_calls": 200}
+{"condition": "massive/calendar_set", "modality": "text", "pool_n": 600, "pool_pos": 300, "pool_prev": 0.5, "native_prev": 0.07034914017717561, "full_N": 11514, "n_models": 6, "oracle_calls": 3592}
+{"condition": "msrvtt/music", "modality": "video", "pool_n": 200, "pool_pos": 100, "pool_prev": 0.5, "native_prev": 0.0733, "full_N": 10000, "n_models": 1, "oracle_calls": 200}
+{"condition": "places/outdoor", "modality": "image", "pool_n": 400, "pool_pos": 200, "pool_prev": 0.5, "native_prev": 0.5589041095890411, "full_N": 36500, "n_models": 4, "oracle_calls": 1597}
+{"condition": "speech/number", "modality": "audio", "pool_n": 300, "pool_pos": 150, "pool_prev": 0.5, "native_prev": 0.36722138412219496, "full_N": 84848, "n_models": 1, "oracle_calls": 275}
+{"condition": "urban/siren", "modality": "audio", "pool_n": 300, "pool_pos": 150, "pool_prev": 0.5, "native_prev": 0.10639028859367843, "full_N": 8732, "n_models": 1, "oracle_calls": 133}

@@ -1,0 +1,451 @@
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe", "trial": 0, "budget": 32, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.0005925999999902842, "n_steps": 2}
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe_b32", "trial": 0, "budget": 32, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.0002495000000095615, "n_steps": 2}
+{"task": "retr", "condition": "clinc/cancel", "method": "udf", "trial": 0, "budget": 32, "n_retrieved": 1, "f1": 0.0, "cost_usd": 0.0005901999999906593}
+{"task": "retr", "condition": "clinc/cancel", "method": "mips", "trial": 0, "budget": 32, "n_retrieved": 32, "f1": 1.0, "cost_usd": 1.4299999975264654e-06}
+{"task": "retr", "condition": "clinc/cancel", "method": "lc", "trial": 0, "budget": 32, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.0001751500000040096}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 209, "f1": 0.46881720430107526, "cost_usd": 0.007138199999985773, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 234, "f1": 0.7877551020408163, "cost_usd": 0.0032100500000069587, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 29, "f1": 0.07017543859649122, "cost_usd": 0.007678400000003194}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.1953125, "cost_usd": 1.6900000048281072e-06}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 53, "f1": 0.11003236245954692, "cost_usd": 0.0048811499999885655}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 231, "f1": 0.9117043121149897, "cost_usd": 0.004504100000019662, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 215, "f1": 0.6836518046709129, "cost_usd": 0.004000099999984741, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 34, "f1": 0.07586206896551724, "cost_usd": 0.0074151999999969576}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 61, "f1": 0.11987381703470032, "cost_usd": 0.0048323999999979605}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 206, "f1": 0.29004329004329, "cost_usd": 0.004777900000021873, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 189, "f1": 0.4134831460674157, "cost_usd": 0.0043209999999760385, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 31, "f1": 0.0627177700348432, "cost_usd": 0.007322799999997187}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 52, "f1": 0.05844155844155844, "cost_usd": 0.005174700000026178}
+{"task": "retr", "condition": "civil_comments/severe", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 30, "f1": 0.027972027972027972, "cost_usd": 0.00669739999997887, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/severe", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 108, "f1": 0.2857142857142857, "cost_usd": 0.002519849999998769, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/severe", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 2, "f1": 0.007751937984496124, "cost_usd": 0.007432100000016817}
+{"task": "retr", "condition": "civil_comments/severe", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.01171875, "cost_usd": 9.09999982923182e-07}
+{"task": "retr", "condition": "civil_comments/severe", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 11, "f1": 0.00749063670411985, "cost_usd": 0.004467450000021245}
+{"task": "retr", "condition": "civil_comments/severe", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 31, "f1": 0.10452961672473866, "cost_usd": 0.006336499999974876, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/severe", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 155, "f1": 0.32116788321167883, "cost_usd": 0.004145450000009987, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/severe", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.007113000000003922}
+{"task": "retr", "condition": "civil_comments/severe", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 4, "f1": 0.015384615384615385, "cost_usd": 0.0042561999999861655}
+{"task": "retr", "condition": "civil_comments/severe", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 43, "f1": 0.22742474916387959, "cost_usd": 0.007220500000016727, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/severe", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 156, "f1": 0.14077669902912623, "cost_usd": 0.0029380000000003292, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/severe", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.007035199999990027}
+{"task": "retr", "condition": "civil_comments/severe", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 12, "f1": 0.029850746268656716, "cost_usd": 0.004039750000004005}
+{"task": "retr", "condition": "civil_comments/threat", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 71, "f1": 0.18960244648318042, "cost_usd": 0.008353999999997086, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/threat", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 133, "f1": 0.010282776349614395, "cost_usd": 0.005921849999992901, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/threat", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 3, "f1": 0.0, "cost_usd": 0.0074071000000230924}
+{"task": "retr", "condition": "civil_comments/threat", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.0078125, "cost_usd": 9.09999982923182e-07}
+{"task": "retr", "condition": "civil_comments/threat", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 1, "f1": 0.0, "cost_usd": 0.00429245000000833}
+{"task": "retr", "condition": "civil_comments/threat", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 142, "f1": 0.09045226130653267, "cost_usd": 0.00691009999999892, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/threat", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 83, "f1": 0.1887905604719764, "cost_usd": 0.0029655499999989843, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/threat", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 3, "f1": 0.007722007722007722, "cost_usd": 0.007105499999994436}
+{"task": "retr", "condition": "civil_comments/threat", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 6, "f1": 0.007633587786259542, "cost_usd": 0.004227450000001909}
+{"task": "retr", "condition": "civil_comments/threat", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 2, "f1": 0.0, "cost_usd": 0.007834900000005973, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/threat", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 190, "f1": 0.6143497757847534, "cost_usd": 0.003305449999999155, "n_steps": 16}
+{"task": "retr", "condition": "civil_comments/threat", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.0, "cost_usd": 0.007020199999999477}
+{"task": "retr", "condition": "civil_comments/threat", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.0, "cost_usd": 0.0037935000000004493}
+{"task": "retr", "condition": "amazon/broken", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 241, "f1": 0.7847082494969819, "cost_usd": 0.005631999999991422, "n_steps": 16}
+{"task": "retr", "condition": "amazon/broken", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 240, "f1": 0.7943548387096774, "cost_usd": 0.0028738500000144995, "n_steps": 16}
+{"task": "retr", "condition": "amazon/broken", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 19, "f1": 0.09454545454545454, "cost_usd": 0.0066089999999974225}
+{"task": "retr", "condition": "amazon/broken", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.91015625, "cost_usd": 1.6900000048281072e-06}
+{"task": "retr", "condition": "amazon/broken", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 20, "f1": 0.10144927536231883, "cost_usd": 0.0034049999999865577}
+{"task": "retr", "condition": "amazon/broken", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 241, "f1": 0.9496981891348089, "cost_usd": 0.005892600000009907, "n_steps": 16}
+{"task": "retr", "condition": "amazon/broken", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 243, "f1": 0.9418837675350702, "cost_usd": 0.0019269499999836626, "n_steps": 16}
+{"task": "retr", "condition": "amazon/broken", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 30, "f1": 0.11188811188811189, "cost_usd": 0.005873300000018844}
+{"task": "retr", "condition": "amazon/broken", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 27, "f1": 0.0989399293286219, "cost_usd": 0.0026517499999840766}
+{"task": "retr", "condition": "amazon/broken", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 199, "f1": 0.8219780219780219, "cost_usd": 0.005818200000021534, "n_steps": 16}
+{"task": "retr", "condition": "amazon/broken", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 224, "f1": 0.65, "cost_usd": 0.0030547999999726017, "n_steps": 16}
+{"task": "retr", "condition": "amazon/broken", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 32, "f1": 0.1597222222222222, "cost_usd": 0.006465600000012728}
+{"task": "retr", "condition": "amazon/broken", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 34, "f1": 0.15862068965517243, "cost_usd": 0.003296549999987519}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 224, "f1": 0.0, "cost_usd": 0.006379800000019031, "n_steps": 16}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 225, "f1": 0.008316008316008315, "cost_usd": 0.002019549999999981, "n_steps": 16}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 35, "f1": 0.013745704467353953, "cost_usd": 0.00655779999999595}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.88671875, "cost_usd": 1.6900000048281072e-06}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 2, "f1": 0.015503875968992248, "cost_usd": 0.003034799999994675}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 238, "f1": 0.024291497975708506, "cost_usd": 0.004783800000012661, "n_steps": 16}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 243, "f1": 0.02404809619238477, "cost_usd": 0.001961249999993697, "n_steps": 16}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 40, "f1": 0.0, "cost_usd": 0.005822300000005498}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.002292799999992212}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 239, "f1": 0.032323232323232316, "cost_usd": 0.003991899999988391, "n_steps": 16}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 241, "f1": 0.03621730382293762, "cost_usd": 0.0018270500000028278, "n_steps": 16}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 40, "f1": 0.033783783783783786, "cost_usd": 0.006439099999994369}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 4, "f1": 0.03076923076923077, "cost_usd": 0.0029113500000050863}
+{"task": "retr", "condition": "goemotions/fear", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 168, "f1": 0.36320754716981135, "cost_usd": 0.004559999999997899, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/fear", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 90, "f1": 0.04046242774566475, "cost_usd": 0.0021325499999989006, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/fear", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 4, "f1": 0.007692307692307693, "cost_usd": 0.004546500000003562}
+{"task": "retr", "condition": "goemotions/fear", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.34375, "cost_usd": 7.799999934832158e-07}
+{"task": "retr", "condition": "goemotions/fear", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 6, "f1": 0.007633587786259542, "cost_usd": 0.001386400000001231}
+{"task": "retr", "condition": "goemotions/fear", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 142, "f1": 0.4874371859296482, "cost_usd": 0.0030828000000155953, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/fear", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 115, "f1": 0.40431266846361186, "cost_usd": 0.002024699999992663, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/fear", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 7, "f1": 0.0, "cost_usd": 0.004508200000003626}
+{"task": "retr", "condition": "goemotions/fear", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 7, "f1": 0.015209125475285171, "cost_usd": 0.0014392999999870426}
+{"task": "retr", "condition": "goemotions/fear", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 211, "f1": 0.60813704496788, "cost_usd": 0.0020630000000210202, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/fear", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 130, "f1": 0.12435233160621761, "cost_usd": 0.0022131999999999152, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/fear", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 9, "f1": 0.007547169811320755, "cost_usd": 0.004434199999991506}
+{"task": "retr", "condition": "goemotions/fear", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.007722007722007722, "cost_usd": 0.0014712500000086948}
+{"task": "retr", "condition": "goemotions/grief", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 118, "f1": 0.07179487179487179, "cost_usd": 0.004673599999989619, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/grief", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 110, "f1": 0.13903743315508021, "cost_usd": 0.002166450000004261, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/grief", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 7, "f1": 0.0, "cost_usd": 0.004704500000002554}
+{"task": "retr", "condition": "goemotions/grief", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.14414414414414414, "cost_usd": 1.1699999902248237e-06}
+{"task": "retr", "condition": "goemotions/grief", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 11, "f1": 0.0, "cost_usd": 0.0014994999999942138}
+{"task": "retr", "condition": "goemotions/grief", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 152, "f1": 0.20087336244541484, "cost_usd": 0.0033146000000101594, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/grief", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 120, "f1": 0.3350253807106599, "cost_usd": 0.002149250000002212, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/grief", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 3, "f1": 0.0, "cost_usd": 0.004656299999993507}
+{"task": "retr", "condition": "goemotions/grief", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 2, "f1": 0.0, "cost_usd": 0.0013423999999986336}
+{"task": "retr", "condition": "goemotions/grief", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 195, "f1": 0.19117647058823528, "cost_usd": 0.0018530000000112068, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/grief", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 198, "f1": 0.18909090909090912, "cost_usd": 0.00211249999998131, "n_steps": 16}
+{"task": "retr", "condition": "goemotions/grief", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 7, "f1": 0.02380952380952381, "cost_usd": 0.004545100000001412}
+{"task": "retr", "condition": "goemotions/grief", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 6, "f1": 0.0, "cost_usd": 0.0014143500000045606}
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 127, "f1": 0.6266318537859007, "cost_usd": 0.00404410000001576, "n_steps": 16}
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 6, "f1": 0.0, "cost_usd": 0.0015400999999997111, "n_steps": 16}
+{"task": "retr", "condition": "clinc/cancel", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 3, "f1": 0.007722007722007722, "cost_usd": 0.004645899999985659}
+{"task": "retr", "condition": "clinc/cancel", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.79296875, "cost_usd": 1.4299999975264654e-06}
+{"task": "retr", "condition": "clinc/cancel", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 6, "f1": 0.007633587786259542, "cost_usd": 0.0009753500000044824}
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 1, "f1": 0.0, "cost_usd": 0.004578199999997423, "n_steps": 16}
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 171, "f1": 0.6838407494145199, "cost_usd": 0.0017742999999939002, "n_steps": 16}
+{"task": "retr", "condition": "clinc/cancel", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.004557400000010148}
+{"task": "retr", "condition": "clinc/cancel", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 4, "f1": 0.023076923076923078, "cost_usd": 0.0010532000000011976}
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 167, "f1": 0.6855791962174941, "cost_usd": 0.002041899999994712, "n_steps": 16}
+{"task": "retr", "condition": "clinc/cancel", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 196, "f1": 0.5221238938053098, "cost_usd": 0.0017865499999913936, "n_steps": 16}
+{"task": "retr", "condition": "clinc/cancel", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 4, "f1": 0.03076923076923077, "cost_usd": 0.004355900000007296}
+{"task": "retr", "condition": "clinc/cancel", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 4, "f1": 0.03076923076923077, "cost_usd": 0.000939299999998866}
+{"task": "retr", "condition": "clinc/oos", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 212, "f1": 0.00432900432900433, "cost_usd": 0.006285800000000563, "n_steps": 16}
+{"task": "retr", "condition": "clinc/oos", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 210, "f1": 0.0, "cost_usd": 0.0019661999999982527, "n_steps": 16}
+{"task": "retr", "condition": "clinc/oos", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 152, "f1": 0.04477611940298508, "cost_usd": 0.006328800000005685}
+{"task": "retr", "condition": "clinc/oos", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.0, "cost_usd": 5.719999990105862e-06}
+{"task": "retr", "condition": "clinc/oos", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 92, "f1": 0.052631578947368425, "cost_usd": 0.005226950000007946}
+{"task": "retr", "condition": "clinc/oos", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 192, "f1": 0.0, "cost_usd": 0.0062934999999981756, "n_steps": 16}
+{"task": "retr", "condition": "clinc/oos", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 194, "f1": 0.0, "cost_usd": 0.001971600000018725, "n_steps": 16}
+{"task": "retr", "condition": "clinc/oos", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 150, "f1": 0.015, "cost_usd": 0.006176999999979671}
+{"task": "retr", "condition": "clinc/oos", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 30, "f1": 0.014285714285714289, "cost_usd": 0.002327300000018795}
+{"task": "retr", "condition": "clinc/oos", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 227, "f1": 0.00419287211740042, "cost_usd": 0.0061322999999902095, "n_steps": 16}
+{"task": "retr", "condition": "clinc/oos", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 178, "f1": 0.0, "cost_usd": 0.0018873500000040622, "n_steps": 16}
+{"task": "retr", "condition": "clinc/oos", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 139, "f1": 0.015424164524421595, "cost_usd": 0.005835999999987962}
+{"task": "retr", "condition": "clinc/oos", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 52, "f1": 0.013245033112582781, "cost_usd": 0.0034746500000153446}
+{"task": "retr", "condition": "massive/audio_volume", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 214, "f1": 0.9021276595744682, "cost_usd": 0.004278199999987464, "n_steps": 16}
+{"task": "retr", "condition": "massive/audio_volume", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 182, "f1": 0.7397260273972602, "cost_usd": 0.001571750000010752, "n_steps": 16}
+{"task": "retr", "condition": "massive/audio_volume", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 1, "f1": 0.007782101167315175, "cost_usd": 0.004354399999982661}
+{"task": "retr", "condition": "massive/audio_volume", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.796875, "cost_usd": 1.0400000007848575e-06}
+{"task": "retr", "condition": "massive/audio_volume", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 2, "f1": 0.015503875968992248, "cost_usd": 0.0008427000000210683}
+{"task": "retr", "condition": "massive/audio_volume", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 209, "f1": 0.8946236559139785, "cost_usd": 0.00042649999997479426, "n_steps": 16}
+{"task": "retr", "condition": "massive/audio_volume", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 210, "f1": 0.8841201716738197, "cost_usd": 0.0015991000000212807, "n_steps": 16}
+{"task": "retr", "condition": "massive/audio_volume", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 5, "f1": 0.03065134099616858, "cost_usd": 0.004181299999999055}
+{"task": "retr", "condition": "massive/audio_volume", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 6, "f1": 0.04580152671755725, "cost_usd": 0.000973799999997027}
+{"task": "retr", "condition": "massive/audio_volume", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 211, "f1": 0.8993576017130621, "cost_usd": 0.0002753999999924872, "n_steps": 16}
+{"task": "retr", "condition": "massive/audio_volume", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 192, "f1": 0.8482142857142857, "cost_usd": 0.0015771500000028027, "n_steps": 16}
+{"task": "retr", "condition": "massive/audio_volume", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.004082199999999148}
+{"task": "retr", "condition": "massive/audio_volume", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 5, "f1": 0.03065134099616858, "cost_usd": 0.0008620000000121308}
+{"task": "retr", "condition": "massive/cooking", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 160, "f1": 0.03658536585365853, "cost_usd": 0.00455239999999435, "n_steps": 16}
+{"task": "retr", "condition": "massive/cooking", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 208, "f1": 0.01886792452830189, "cost_usd": 0.0016357000000084554, "n_steps": 16}
+{"task": "retr", "condition": "massive/cooking", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.00448769999999854}
+{"task": "retr", "condition": "massive/cooking", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.023076923076923078, "cost_usd": 1.4299999975264654e-06}
+{"task": "retr", "condition": "massive/cooking", "method": "lc", "trial": 0, "budget": 256, "n_retrieved": 6, "f1": 0.2, "cost_usd": 0.0010407999999983986}
+{"task": "retr", "condition": "massive/cooking", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 160, "f1": 0.03658536585365853, "cost_usd": 0.0005730000000028213, "n_steps": 16}
+{"task": "retr", "condition": "massive/cooking", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 172, "f1": 0.03409090909090909, "cost_usd": 0.0017301000000031763, "n_steps": 16}
+{"task": "retr", "condition": "massive/cooking", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 2, "f1": 0.0, "cost_usd": 0.004341799999991736}
+{"task": "retr", "condition": "massive/cooking", "method": "lc", "trial": 1, "budget": 256, "n_retrieved": 3, "f1": 0.0, "cost_usd": 0.0008681500000022879}
+{"task": "retr", "condition": "massive/cooking", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 158, "f1": 0.037037037037037035, "cost_usd": 0.0007654999999999745, "n_steps": 16}
+{"task": "retr", "condition": "massive/cooking", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 173, "f1": 0.011299435028248588, "cost_usd": 0.0016899000000023534, "n_steps": 16}
+{"task": "retr", "condition": "massive/cooking", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.0, "cost_usd": 0.004202499999991005}
+{"task": "retr", "condition": "massive/cooking", "method": "lc", "trial": 2, "budget": 256, "n_retrieved": 4, "f1": 0.0, "cost_usd": 0.0010188500000083422}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 0, "budget": 16, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.010355199999992237}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 0, "budget": 16, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 0, "budget": 16, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.004145200000010618}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 0, "budget": 16, "n_retrieved": 1, "f1": 0.11764705882352941, "cost_usd": 0.01015240000000972}
+{"task": "retr", "condition": "speech/stop", "method": "mips", "trial": 0, "budget": 16, "n_retrieved": 16, "f1": 0.0625, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 114, "f1": 0.49180327868852464, "cost_usd": 0.015479900000002544}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 59, "f1": 0.39199999999999996, "cost_usd": 0.007398399999999583}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 12, "f1": 0.03940886699507389, "cost_usd": 0.010361149999994268}
+{"task": "retr", "condition": "coco/traffic_light", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.49217002237136465, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 101, "f1": 0.4315068493150685, "cost_usd": 0.006348000000002685}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 58, "f1": 0.4016064257028113, "cost_usd": 0.0068064000000163105}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.05769230769230769, "cost_usd": 0.010078449999980421}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 90, "f1": 0.42704626334519574, "cost_usd": 0.0042917000000102234}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 65, "f1": 0.390625, "cost_usd": 0.006825649999996131}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 19, "f1": 0.0857142857142857, "cost_usd": 0.00912485000000629}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 56, "f1": 0.06153846153846154, "cost_usd": 0.01579309999999623}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 14, "f1": 0.08695652173913043, "cost_usd": 0.004951099999999542}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 9, "f1": 0.0, "cost_usd": 0.011546199999997953}
+{"task": "retr", "condition": "coco/hair_drier", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.04528301886792453, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 30, "f1": 0.0, "cost_usd": 0.012669049999999515}
+{"task": "retr", "condition": "clinc/cancel", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 221, "f1": 0.8301886792452831, "cost_usd": 0.00792549999999892}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.23076923076923078, "cost_usd": 0.017347749999998996}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 23, "f1": 0.0, "cost_usd": 0.010438399999998182}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 29, "f1": 0.0, "cost_usd": 0.011569600000001401}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 17, "f1": 0.15384615384615383, "cost_usd": 0.006231350000007296}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 114, "f1": 0.49180327868852464, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 59, "f1": 0.39199999999999996, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 12, "f1": 0.03940886699507389, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.49217002237136465, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 101, "f1": 0.4315068493150685, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 58, "f1": 0.4016064257028113, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.05769230769230769, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 90, "f1": 0.42704626334519574, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 65, "f1": 0.390625, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 19, "f1": 0.0857142857142857, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 56, "f1": 0.06153846153846154, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 14, "f1": 0.08695652173913043, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 9, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.04528301886792453, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 30, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.23076923076923078, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 23, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 29, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 17, "f1": 0.15384615384615383, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 18, "f1": 0.0, "cost_usd": 0.0007098499999926844}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 207, "f1": 0.5454545454545455, "cost_usd": 0.013773249999985637}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 176, "f1": 0.3776595744680851, "cost_usd": 0.005149400000021842}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 11, "f1": 0.0, "cost_usd": 0.012905749999987393}
+{"task": "retr", "condition": "places/ice_rink", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.513157894736842, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 216, "f1": 0.5480769230769231, "cost_usd": 0.0030457500000125037}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 205, "f1": 0.5530864197530865, "cost_usd": 0.005840899999981275}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 15, "f1": 0.018604651162790697, "cost_usd": 0.012873750000011341}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 63, "f1": 0.030418250950570342, "cost_usd": 0.015387500000002774}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 13, "f1": 0.07511737089201878, "cost_usd": 0.004435650000004898}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 17, "f1": 0.009216589861751152, "cost_usd": 0.012909999999976662}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 4, "f1": 0.015384615384615385, "cost_usd": 0.15112880000000928}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 120, "f1": 0.6223404255319148, "cost_usd": 0.06347799999997505}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 10, "f1": 0.06766917293233082, "cost_usd": 0.15911640000001626}
+{"task": "retr", "condition": "speech/stop", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.0390625, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 127, "f1": 0.6631853785900783, "cost_usd": 0.16113920000000803}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 55, "f1": 0.006430868167202572, "cost_usd": 0.06780319999998596}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 7, "f1": 0.053231939163498096, "cost_usd": 0.15916039999999043}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 125, "f1": 0.6561679790026247, "cost_usd": 0.12677720000002068}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 151, "f1": 0.7272727272727272, "cost_usd": 0.06776039999999739}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.16336200000000645}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 145, "f1": 0.7231920199501247, "cost_usd": 0.16266159999997853}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 136, "f1": 0.0, "cost_usd": 0.0685432000000219}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 13, "f1": 0.05947955390334572, "cost_usd": 0.1676531999999895}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.01953125, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 163, "f1": 0.7780429594272077, "cost_usd": 0.09834039999998367}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 112, "f1": 0.16304347826086954, "cost_usd": 0.06841640000001803}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.1653852000000029}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 191, "f1": 0.854586129753915, "cost_usd": 0.05849240000000577}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 148, "f1": 0.0, "cost_usd": 0.06836319999999318}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 8, "f1": 0.045454545454545456, "cost_usd": 0.16967520000000036}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 203, "f1": 0.8801742919389979, "cost_usd": 0.22962960000000976}
+{"task": "retr", "condition": "urban/siren", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 189, "f1": 0.1258426966292135, "cost_usd": 0.13493319999997766}
+{"task": "retr", "condition": "urban/siren", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 22, "f1": 0.09352517985611511, "cost_usd": 0.23229640000002405}
+{"task": "retr", "condition": "urban/siren", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.99609375, "cost_usd": 0.0}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 191, "f1": 0.854586129753915, "cost_usd": 0.07143119999997793}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 114, "f1": 0.49180327868852464, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 59, "f1": 0.39199999999999996, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 12, "f1": 0.03940886699507389, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.49217002237136465, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 101, "f1": 0.4315068493150685, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 58, "f1": 0.4016064257028113, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.05769230769230769, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 90, "f1": 0.42704626334519574, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 65, "f1": 0.390625, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 19, "f1": 0.0857142857142857, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 56, "f1": 0.06153846153846154, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 14, "f1": 0.08695652173913043, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 9, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.04528301886792453, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 30, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.23076923076923078, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 23, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 29, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 17, "f1": 0.15384615384615383, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 18, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 207, "f1": 0.5454545454545455, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 176, "f1": 0.3776595744680851, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 11, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.513157894736842, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 216, "f1": 0.5480769230769231, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 205, "f1": 0.5530864197530865, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 15, "f1": 0.018604651162790697, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 63, "f1": 0.030418250950570342, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 13, "f1": 0.07511737089201878, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 17, "f1": 0.009216589861751152, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 4, "f1": 0.015384615384615385, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 120, "f1": 0.6223404255319148, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 10, "f1": 0.06766917293233082, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.0390625, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 127, "f1": 0.6631853785900783, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 55, "f1": 0.006430868167202572, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 7, "f1": 0.053231939163498096, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 125, "f1": 0.6561679790026247, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 151, "f1": 0.7272727272727272, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 145, "f1": 0.7231920199501247, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 136, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 13, "f1": 0.05947955390334572, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.01953125, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 159, "f1": 0.7662650602409639, "cost_usd": 0.0037344000000132382}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 112, "f1": 0.16304347826086954, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 191, "f1": 0.854586129753915, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 148, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 8, "f1": 0.045454545454545456, "cost_usd": 0.0}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 201, "f1": 0.862144420131291, "cost_usd": 0.17810759999997572}
+{"task": "retr", "condition": "urban/siren", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 182, "f1": 0.0045662100456621, "cost_usd": 0.13872320000001537}
+{"task": "retr", "condition": "urban/siren", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 24, "f1": 0.07857142857142857, "cost_usd": 0.22456999999999994}
+{"task": "retr", "condition": "urban/siren", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.99609375, "cost_usd": 0.0}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 190, "f1": 0.852017937219731, "cost_usd": 0.0504703999999947}
+{"task": "retr", "condition": "urban/siren", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 181, "f1": 0.0, "cost_usd": 0.1391112000000021}
+{"task": "retr", "condition": "urban/siren", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 32, "f1": 0.10416666666666667, "cost_usd": 0.2244015999999931}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 201, "f1": 0.8752735229759301, "cost_usd": 0.0251908000000185}
+{"task": "retr", "condition": "urban/siren", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 226, "f1": 0.9253112033195021, "cost_usd": 0.14212319999998613}
+{"task": "retr", "condition": "urban/siren", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 22, "f1": 0.11510791366906475, "cost_usd": 0.21507439999999178}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 114, "f1": 0.49180327868852464, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 59, "f1": 0.39199999999999996, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 12, "f1": 0.03940886699507389, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.49217002237136465, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 101, "f1": 0.4315068493150685, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 58, "f1": 0.4016064257028113, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.05769230769230769, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 90, "f1": 0.42704626334519574, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 65, "f1": 0.390625, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/traffic_light", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 19, "f1": 0.0857142857142857, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 56, "f1": 0.06153846153846154, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 14, "f1": 0.08695652173913043, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 9, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.04528301886792453, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 30, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.23076923076923078, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 23, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 29, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 17, "f1": 0.15384615384615383, "cost_usd": 0.0}
+{"task": "retr", "condition": "coco/hair_drier", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 18, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 207, "f1": 0.5454545454545455, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 176, "f1": 0.3776595744680851, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 11, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.513157894736842, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 216, "f1": 0.5480769230769231, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 205, "f1": 0.5530864197530865, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 15, "f1": 0.018604651162790697, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 63, "f1": 0.030418250950570342, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 13, "f1": 0.07511737089201878, "cost_usd": 0.0}
+{"task": "retr", "condition": "places/ice_rink", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 17, "f1": 0.009216589861751152, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 4, "f1": 0.015384615384615385, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 120, "f1": 0.6223404255319148, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 10, "f1": 0.06766917293233082, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.0390625, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 127, "f1": 0.6631853785900783, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 55, "f1": 0.006430868167202572, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 7, "f1": 0.053231939163498096, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 125, "f1": 0.6561679790026247, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 151, "f1": 0.7272727272727272, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/stop", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 145, "f1": 0.7231920199501247, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 136, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 13, "f1": 0.05947955390334572, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.01953125, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 159, "f1": 0.7662650602409639, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 112, "f1": 0.16304347826086954, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 3, "f1": 0.023166023166023165, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 191, "f1": 0.854586129753915, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 148, "f1": 0.0, "cost_usd": 0.0}
+{"task": "retr", "condition": "speech/fwd_bwd", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 8, "f1": 0.045454545454545456, "cost_usd": 0.0}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 124, "f1": 0.46842105263157896, "cost_usd": 0.2380296000000044}
+{"task": "retr", "condition": "urban/siren", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 149, "f1": 0.0, "cost_usd": 0.1327732000000026}
+{"task": "retr", "condition": "urban/siren", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 40, "f1": 0.08108108108108107, "cost_usd": 0.23258039999998914}
+{"task": "retr", "condition": "urban/siren", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.99609375, "cost_usd": 0.0}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 185, "f1": 0.8344671201814059, "cost_usd": 0.18732479999999896}
+{"task": "retr", "condition": "urban/siren", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 128, "f1": 0.0, "cost_usd": 0.12306320000001847}
+{"task": "retr", "condition": "urban/siren", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 43, "f1": 0.08695652173913043, "cost_usd": 0.2179727999999841}
+{"task": "retr", "condition": "urban/siren", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 60, "f1": 0.0, "cost_usd": 0.18470360000000596}
+{"task": "retr", "condition": "urban/siren", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 214, "f1": 0.897872340425532, "cost_usd": 0.14283320000001254}
+{"task": "retr", "condition": "urban/siren", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 41, "f1": 0.10101010101010101, "cost_usd": 0.20297959999999193}
+{"task": "retr", "condition": "urban/gunshot", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 64, "f1": 0.39375, "cost_usd": 0.20991520000001174}
+{"task": "retr", "condition": "urban/gunshot", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 144, "f1": 0.6449999999999999, "cost_usd": 0.10680320000000165}
+{"task": "retr", "condition": "urban/gunshot", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 5, "f1": 0.03065134099616858, "cost_usd": 0.22791679999997427}
+{"task": "retr", "condition": "urban/gunshot", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.75390625, "cost_usd": 0.0}
+{"task": "retr", "condition": "urban/gunshot", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 8, "f1": 0.06060606060606061, "cost_usd": 0.21274480000002427}
+{"task": "retr", "condition": "urban/gunshot", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 143, "f1": 0.6867167919799498, "cost_usd": 0.10757719999998017}
+{"task": "retr", "condition": "urban/gunshot", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 6, "f1": 0.03816793893129771, "cost_usd": 0.21873720000002095}
+{"task": "retr", "condition": "urban/gunshot", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 32, "f1": 0.2152777777777778, "cost_usd": 0.19866479999998887}
+{"task": "retr", "condition": "urban/gunshot", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 133, "f1": 0.5912596401028278, "cost_usd": 0.10234320000000707}
+{"task": "retr", "condition": "urban/gunshot", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 5, "f1": 0.03065134099616858, "cost_usd": 0.19814439999998967}
+{"task": "retr", "condition": "cremad/fear", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 1, "f1": 0.0, "cost_usd": 0.2135691999999949}
+{"task": "retr", "condition": "cremad/fear", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 45, "f1": 0.053156146179401995, "cost_usd": 0.10105319999999551}
+{"task": "retr", "condition": "cremad/fear", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.2075416000000132}
+{"task": "retr", "condition": "cremad/fear", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.21484375, "cost_usd": 0.0}
+{"task": "retr", "condition": "cremad/fear", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.2034755999999902}
+{"task": "retr", "condition": "cremad/fear", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 36, "f1": 0.020547945205479454, "cost_usd": 0.10815320000000384}
+{"task": "retr", "condition": "cremad/fear", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 1, "f1": 0.0, "cost_usd": 0.18966079999998442}
+{"task": "retr", "condition": "cremad/fear", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.1842320000000086}
+{"task": "retr", "condition": "cremad/fear", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 66, "f1": 0.09316770186335403, "cost_usd": 0.10246319999998832}
+{"task": "retr", "condition": "cremad/fear", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 0, "f1": 0.0, "cost_usd": 0.1750120000000095}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 221, "f1": 0.33962264150943394, "cost_usd": 0.01353739999998993}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 221, "f1": 0.2641509433962264, "cost_usd": 0.006915050000003475}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 24, "f1": 0.07857142857142857, "cost_usd": 0.012142150000016727}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.3359375, "cost_usd": 0.0}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 233, "f1": 0.27402862985685067, "cost_usd": 0.0056641500000012}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 243, "f1": 0.24448897795591182, "cost_usd": 0.006473799999980656}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 13, "f1": 0.022304832713754646, "cost_usd": 0.011961800000023004}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 222, "f1": 0.2761506276150627, "cost_usd": 0.0033344499999827804}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 219, "f1": 0.2694736842105263, "cost_usd": 0.006358800000015208}
+{"task": "retr", "condition": "msrvtt/cooking", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 22, "f1": 0.050359712230215826, "cost_usd": 0.011720699999983708}
+{"task": "retr", "condition": "msrvtt/ad", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 118, "f1": 0.08191126279863482, "cost_usd": 0.01791235000001734}
+{"task": "retr", "condition": "msrvtt/ad", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 177, "f1": 0.06818181818181818, "cost_usd": 0.01058074999997416}
+{"task": "retr", "condition": "msrvtt/ad", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 19, "f1": 0.020618556701030927, "cost_usd": 0.014925050000016427}
+{"task": "retr", "condition": "msrvtt/ad", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.12529002320185617, "cost_usd": 0.0}
+{"task": "retr", "condition": "msrvtt/ad", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 94, "f1": 0.03717472118959108, "cost_usd": 0.013350799999983565}
+{"task": "retr", "condition": "msrvtt/ad", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 158, "f1": 0.08408408408408409, "cost_usd": 0.010140750000005028}
+{"task": "retr", "condition": "msrvtt/ad", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 17, "f1": 0.03125, "cost_usd": 0.014497099999999818}
+{"task": "retr", "condition": "msrvtt/ad", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 112, "f1": 0.06968641114982578, "cost_usd": 0.010964000000001306}
+{"task": "retr", "condition": "msrvtt/ad", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 149, "f1": 0.0, "cost_usd": 0.010417000000018106}
+{"task": "retr", "condition": "msrvtt/ad", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 19, "f1": 0.041237113402061855, "cost_usd": 0.013944749999978967}
+{"task": "retr", "condition": "k400/guitar", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 151, "f1": 0.6096866096866097, "cost_usd": 0.018548799999990706}
+{"task": "retr", "condition": "k400/guitar", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 201, "f1": 0.85785536159601, "cost_usd": 0.011682100000001583}
+{"task": "retr", "condition": "k400/guitar", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 13, "f1": 0.02816901408450704, "cost_usd": 0.018461650000006102}
+{"task": "retr", "condition": "k400/guitar", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.3859649122807018, "cost_usd": 0.0}
+{"task": "retr", "condition": "k400/guitar", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 222, "f1": 0.8293838862559242, "cost_usd": 0.009429099999977097}
+{"task": "retr", "condition": "k400/guitar", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 210, "f1": 0.8536585365853658, "cost_usd": 0.011843500000026097}
+{"task": "retr", "condition": "k400/guitar", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 12, "f1": 0.028301886792452827, "cost_usd": 0.017886899999979278}
+{"task": "retr", "condition": "k400/guitar", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 205, "f1": 0.7456790123456789, "cost_usd": 0.005548400000009224}
+{"task": "retr", "condition": "k400/guitar", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 1, "f1": 0.0, "cost_usd": 0.010272549999996272}
+{"task": "retr", "condition": "k400/guitar", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 15, "f1": 0.027906976744186043, "cost_usd": 0.017732499999993934}
+{"task": "retr", "condition": "inat/insect", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 244, "f1": 0.968, "cost_usd": 0.01078189999998358}
+{"task": "retr", "condition": "inat/insect", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 242, "f1": 0.9598393574297189, "cost_usd": 0.004985699999991766}
+{"task": "retr", "condition": "inat/insect", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 120, "f1": 0.3457446808510638, "cost_usd": 0.014638000000019247}
+{"task": "retr", "condition": "inat/insect", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.96484375, "cost_usd": 0.0}
+{"task": "retr", "condition": "inat/insect", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 233, "f1": 0.7893660531697341, "cost_usd": 0.012976350000002412}
+{"task": "retr", "condition": "inat/insect", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 243, "f1": 0.965931863727455, "cost_usd": 0.0037552000000005137}
+{"task": "retr", "condition": "inat/insect", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 123, "f1": 0.2796833773087071, "cost_usd": 0.015080349999976761}
+{"task": "retr", "condition": "inat/insect", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 244, "f1": 0.86, "cost_usd": 0.011205600000010918}
+{"task": "retr", "condition": "inat/insect", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 240, "f1": 0.9637096774193549, "cost_usd": 0.004695700000013403}
+{"task": "retr", "condition": "inat/insect", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 119, "f1": 0.36266666666666664, "cost_usd": 0.014576049999988072}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "uqe", "trial": 0, "budget": 256, "n_retrieved": 192, "f1": 0.6160714285714286, "cost_usd": 0.012569049999996196}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "uqe_b16", "trial": 0, "budget": 256, "n_retrieved": 171, "f1": 0.45433255269320844, "cost_usd": 0.008696600000007493}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "udf", "trial": 0, "budget": 256, "n_retrieved": 53, "f1": 0.058252427184466014, "cost_usd": 0.013884550000000218}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "mips", "trial": 0, "budget": 256, "n_retrieved": 256, "f1": 0.9765625, "cost_usd": 0.0}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "uqe", "trial": 1, "budget": 256, "n_retrieved": 192, "f1": 0.5491071428571429, "cost_usd": 0.012617149999982757}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "uqe_b16", "trial": 1, "budget": 256, "n_retrieved": 158, "f1": 0.40579710144927533, "cost_usd": 0.008574600000002874}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "udf", "trial": 1, "budget": 256, "n_retrieved": 70, "f1": 0.061349693251533735, "cost_usd": 0.014928200000014158}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "uqe", "trial": 2, "budget": 256, "n_retrieved": 203, "f1": 0.8191721132897603, "cost_usd": 0.010360849999983657}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "uqe_b16", "trial": 2, "budget": 256, "n_retrieved": 183, "f1": 0.39635535307517084, "cost_usd": 0.008244600000011815}
+{"task": "retr", "condition": "inat/fungus_retr", "method": "udf", "trial": 2, "budget": 256, "n_retrieved": 58, "f1": 0.05732484076433121, "cost_usd": 0.014263449999987188}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 180, "f1": 0.17889908256880735, "cost_usd": 0.0075130000000172}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 179, "f1": 0.1793103448275862, "cost_usd": 0.007517000000007101}
+{"task": "retr", "condition": "civil_comments/toxic", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 185, "f1": 0.18140589569160998, "cost_usd": 0.007512999999988779}
+{"task": "retr", "condition": "civil_comments/severe", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 69, "f1": 0.006153846153846153, "cost_usd": 0.007302199999998038}
+{"task": "retr", "condition": "civil_comments/severe", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 69, "f1": 0.006153846153846153, "cost_usd": 0.007302199999998038}
+{"task": "retr", "condition": "civil_comments/severe", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 66, "f1": 0.006211180124223603, "cost_usd": 0.007302199999998038}
+{"task": "retr", "condition": "civil_comments/threat", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 42, "f1": 0.006711409395973154, "cost_usd": 0.008046800000016674}
+{"task": "retr", "condition": "civil_comments/threat", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 45, "f1": 0.006644518272425249, "cost_usd": 0.008046799999988252}
+{"task": "retr", "condition": "civil_comments/threat", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 43, "f1": 0.006688963210702341, "cost_usd": 0.008046799999988252}
+{"task": "retr", "condition": "amazon/broken", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 255, "f1": 0.9080234833659492, "cost_usd": 0.007613200000008646}
+{"task": "retr", "condition": "amazon/broken", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 255, "f1": 0.9080234833659492, "cost_usd": 0.007613200000008646}
+{"task": "retr", "condition": "amazon/broken", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 254, "f1": 0.9058823529411765, "cost_usd": 0.007613199999980225}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 246, "f1": 0.8964143426294822, "cost_usd": 0.01003120000001445}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 246, "f1": 0.8964143426294822, "cost_usd": 0.010031199999986029}
+{"task": "retr", "condition": "amazon/onestar_giftcard", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 246, "f1": 0.8964143426294822, "cost_usd": 0.01003120000001445}
+{"task": "retr", "condition": "goemotions/fear", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 122, "f1": 0.417989417989418, "cost_usd": 0.007012599999995928}
+{"task": "retr", "condition": "goemotions/fear", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 122, "f1": 0.42328042328042326, "cost_usd": 0.007012599999995928}
+{"task": "retr", "condition": "goemotions/fear", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 122, "f1": 0.42328042328042326, "cost_usd": 0.007012599999995928}
+{"task": "retr", "condition": "goemotions/grief", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 185, "f1": 0.183206106870229, "cost_usd": 0.007157800000015868}
+{"task": "retr", "condition": "goemotions/grief", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 185, "f1": 0.183206106870229, "cost_usd": 0.007157799999987446}
+{"task": "retr", "condition": "goemotions/grief", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 184, "f1": 0.18390804597701146, "cost_usd": 0.007157800000015868}
+{"task": "retr", "condition": "clinc/cancel", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 222, "f1": 0.8284518828451882, "cost_usd": 0.006970199999983606}
+{"task": "retr", "condition": "clinc/cancel", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 221, "f1": 0.8301886792452831, "cost_usd": 0.006970200000012028}
+{"task": "retr", "condition": "clinc/cancel", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 221, "f1": 0.8301886792452831, "cost_usd": 0.006970199999983606}
+{"task": "retr", "condition": "clinc/oos", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 185, "f1": 0.0, "cost_usd": 0.00873920000000794}
+{"task": "retr", "condition": "clinc/oos", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 183, "f1": 0.0, "cost_usd": 0.00873920000000794}
+{"task": "retr", "condition": "clinc/oos", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 181, "f1": 0.0, "cost_usd": 0.00873920000000794}
+{"task": "retr", "condition": "massive/audio_volume", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 189, "f1": 0.8179775280898877, "cost_usd": 0.0066822000000001935}
+{"task": "retr", "condition": "massive/audio_volume", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 189, "f1": 0.8179775280898877, "cost_usd": 0.0066822000000001935}
+{"task": "retr", "condition": "massive/audio_volume", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 189, "f1": 0.8179775280898877, "cost_usd": 0.0066822000000001935}
+{"task": "retr", "condition": "massive/cooking", "method": "lotus", "trial": 0, "budget": 256, "n_retrieved": 144, "f1": 0.040540540540540536, "cost_usd": 0.00696519999999623}
+{"task": "retr", "condition": "massive/cooking", "method": "lotus", "trial": 1, "budget": 256, "n_retrieved": 144, "f1": 0.040540540540540536, "cost_usd": 0.00696519999999623}
+{"task": "retr", "condition": "massive/cooking", "method": "lotus", "trial": 2, "budget": 256, "n_retrieved": 145, "f1": 0.040268456375838924, "cost_usd": 0.00696519999999623}

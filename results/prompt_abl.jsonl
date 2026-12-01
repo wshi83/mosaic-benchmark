@@ -1,0 +1,8 @@
+{"condition": "civil_comments/toxic", "ablation": "paraphrase", "bias_mean": -0.09199999999999997, "bias_std": 0.1340414529580723, "bias_min": -0.26999999999999996, "bias_max": 0.14, "biases": [-0.13999999999999996, -0.12666666666666665, 0.14, -0.26999999999999996, -0.0633333333333333], "k": 5}
+{"condition": "civil_comments/toxic", "ablation": "fewshot", "n_shot": 0, "bias": -0.13999999999999996, "acc": 0.7066666666666667}
+{"condition": "civil_comments/toxic", "ablation": "fewshot", "n_shot": 2, "bias": -0.20999999999999996, "acc": 0.69}
+{"condition": "civil_comments/toxic", "ablation": "fewshot", "n_shot": 4, "bias": -0.1933333333333333, "acc": 0.68}
+{"condition": "amazon/dissatisfied", "ablation": "paraphrase", "bias_mean": 0.014666666666666694, "bias_std": 0.01292714628644356, "bias_min": -0.010000000000000009, "bias_max": 0.026666666666666727, "biases": [0.01666666666666672, 0.023333333333333317, 0.026666666666666727, -0.010000000000000009, 0.01666666666666672], "k": 5}
+{"condition": "amazon/dissatisfied", "ablation": "fewshot", "n_shot": 0, "bias": 0.01666666666666672, "acc": 0.91}
+{"condition": "amazon/dissatisfied", "ablation": "fewshot", "n_shot": 2, "bias": -0.019999999999999962, "acc": 0.9333333333333333}
+{"condition": "amazon/dissatisfied", "ablation": "fewshot", "n_shot": 4, "bias": -0.013333333333333308, "acc": 0.92}

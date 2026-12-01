@@ -1,0 +1,150 @@
+"""Generate the table of the reasoning-on control.
+
+Reads results/reasoning_control_summary.json (written by
+experiments/run_reasoning_control.py) and writes outputs/tables/reasoning_control.tex. For
+each Civil Comments condition x oracle, the table gives the signed bias on a fixed 300-row
+balanced subsample under three settings (the June 2026 cached verdicts, a November 2026
+re-query under the June reasoning-off protocol, and a November run with reasoning on). The
+change column is the same-period effect of reasoning, reasoning - re-query, with a 95%
+paired-bootstrap CI recomputed from results/reasoning_control.jsonl on the bootstrap indices
+of run_reasoning_control.summarize (which reproduce the reasoning - June CI stored in the
+summary, asserted); the difference between June and the re-query is drift. The other columns
+are the June / November row agreement of the two reasoning-off runs, accuracy against gold
+(June -> reasoning), and PPI++ coverage at n=100 with the reasoning-on census.
+
+Usage:
+    python -m experiments.make_reasoning_table
+"""
+
+import json
+from decimal import ROUND_HALF_UP, Decimal
+
+import numpy as np
+
+from mosaic import config
+
+SRC = config.RESULTS_DIR / "reasoning_control_summary.json"
+OUT = config.TABLES_DIR / "reasoning_control.tex"
+
+CONDS = [("civil_comments/toxic", "toxic"), ("civil_comments/threat", "threat")]
+ORACLES = [("gpt-5.4-nano", "nano"), ("gpt-5.5", "gpt-5.5"), ("claude-opus-4-8", "Opus")]
+
+CAPTION = (
+    "\\caption{\\textbf{Reasoning moves the gap but does not remove it, and PPI++ still "
+    "corrects it.} Signed oracle bias (points; gold rate $50\\%$) on a fixed $300$-row "
+    "balanced subsample ($150$ gold-positive, $150$ gold-negative) of each Civil Comments "
+    "main-suite pool: the June 2026 cached verdicts (reasoning off), a November 2026 re-query "
+    "under the June protocol (re-q.), and a November run with reasoning on (reas.; OpenAI "
+    "\\texttt{reasoning\\_effort=high}; Anthropic adaptive thinking at effort max). "
+    "$\\Delta$ is the effect of reasoning in the same period, reas.$-$re-q., with a $95\\%$ "
+    "paired-bootstrap CI over rows, so model drift (June$\\to$re-q.) does not enter it; "
+    "agree is the June--November row agreement of the two reasoning-off runs; acc is "
+    "accuracy against gold, June$\\to$reasoning; PPI++ is coverage at $n{=}100$ "
+    "($400$ anchor draws) with the reasoning-on verdicts as the census. nano and Opus "
+    "denote \\texttt{gpt-5.4-nano} and \\texttt{claude-opus-4-8}.}"
+)
+
+
+def pct(x):
+    """Return a fraction in percent, rounded to one decimal.
+
+    Halves are rounded away from zero (377/400 -> 94.3).
+    """
+    return float((Decimal(repr(x)) * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
+
+
+def pt(x):
+    return f"${pct(x):+.1f}$"
+
+
+def same_period_change():
+    """Compute the same-period effect of reasoning, reasoning - re-query, for every cell.
+
+    The bootstrap runs on the indices of run_reasoning_control.summarize (one
+    default_rng(20261103), 2000 x n per cell, cells in CONDS x ORACLES order, which is the
+    CONDS x MODELS order of that script); the reasoning - June interval on the same indices
+    must reproduce the one stored in the summary.
+
+    Returns:
+        A dict (condition, model) -> {"point", "lo", "hi"}: the change and the ends of its
+        95% paired-bootstrap interval.
+    """
+    recs_all = [
+        json.loads(l)
+        for l in (config.RESULTS_DIR / "reasoning_control.jsonl").read_text().splitlines()
+    ]
+    pub = {
+        (c["condition"], c["model"]): c["bias_change_reasoning_minus_june"]
+        for c in json.loads(SRC.read_text())["cells"]
+    }
+
+    def as01(v):
+        return np.array([0 if x is None else int(x) for x in v])
+
+    rng = np.random.default_rng(20261103)
+    out = {}
+    for cond, _ in CONDS:
+        recs = [r for r in recs_all if r["condition"] == cond]
+        n = len(recs)
+        for model, _ in ORACLES:
+            fj = as01([r["june"].get(model) for r in recs])
+            fon = as01([r["arms"]["reasoning"].get(model) for r in recs])
+            foff = as01([r["arms"]["requery"].get(model) for r in recs])
+            idx = rng.integers(0, n, (2000, n))
+            dj = fon[idx].mean(1) - fj[idx].mean(1)
+            p = pub[(cond, model)]
+            assert abs(fon.mean() - fj.mean() - p["point"]) < 1e-12
+            assert abs(np.quantile(dj, 0.025) - p["lo"]) < 1e-12
+            assert abs(np.quantile(dj, 0.975) - p["hi"]) < 1e-12
+            d = fon[idx].mean(1) - foff[idx].mean(1)
+            out[(cond, model)] = {
+                "point": float(fon.mean() - foff.mean()),
+                "lo": float(np.quantile(d, 0.025)),
+                "hi": float(np.quantile(d, 0.975)),
+            }
+    return out
+
+
+def main():
+    cells = json.loads(SRC.read_text())["cells"]
+    by = {(c["condition"], c["model"]): c for c in cells}
+    change = same_period_change()
+    L = [
+        "% Generated by experiments/make_reasoning_table.py; do not edit by hand.",
+        "\\begin{table}[t]",
+        "\\centering",
+        "\\small",
+        "\\setlength{\\tabcolsep}{3pt}",
+        CAPTION,
+        "\\label{tab:reasoning}",
+        "\\adjustbox{max width=\\columnwidth}{",
+        "\\begin{tabular}{llrrrcccc}",
+        "\\toprule",
+        " & & \\multicolumn{3}{c}{\\textbf{signed bias (pt)}} & & & & \\\\",
+        "\\cmidrule(lr){3-5}",
+        "\\textbf{Cond.} & \\textbf{Oracle} & \\textbf{June} & \\textbf{re-q.} & "
+        "\\textbf{reas.} & $\\boldsymbol{\\Delta}$ {\\scriptsize[95\\% CI]} & \\textbf{agree} & "
+        "\\textbf{acc} & \\textbf{PPI++} \\\\",
+        "\\midrule",
+    ]
+    for i, (cond, disp) in enumerate(CONDS):
+        if i:
+            L.append("\\addlinespace[2pt]")
+        for j, (model, short) in enumerate(ORACLES):
+            c = by[(cond, model)]
+            d = change[(cond, model)]
+            L.append(
+                f"{disp if j == 0 else ''} & {short} & {pt(c['june']['signed_bias'])} & "
+                f"{pt(c['requery']['signed_bias'])} & {pt(c['reasoning']['signed_bias'])} & "
+                f"{pt(d['point'])} {{\\scriptsize[{pt(d['lo'])}, {pt(d['hi'])}]}} & "
+                f"{pct(c['june_requery_agreement']):.1f}\\% & "
+                f"{pct(c['june']['accuracy']):.1f}$\\to${pct(c['reasoning']['accuracy']):.1f} & "
+                f"{pct(c['ppi_coverage_reasoning_n100']):.1f}\\% \\\\"
+            )
+    L += ["\\bottomrule", "\\end{tabular}}", "\\end{table}", ""]
+    OUT.write_text("\n".join(L))
+    print(f"wrote {OUT}")
+
+
+if __name__ == "__main__":
+    main()

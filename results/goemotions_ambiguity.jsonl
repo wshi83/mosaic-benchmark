@@ -1,0 +1,12 @@
+{"condition": "goemotions/gratitude", "emotion": "gratitude", "model": "claude-haiku-4-5", "acc_agree": 0.9717171717171718, "acc_split": 0.6568627450980392, "n_agree": 495, "n_split": 102}
+{"condition": "goemotions/gratitude", "emotion": "gratitude", "model": "claude-opus-4-8", "acc_agree": 0.9417670682730924, "acc_split": 0.43137254901960786, "n_agree": 498, "n_split": 102}
+{"condition": "goemotions/gratitude", "emotion": "gratitude", "model": "claude-sonnet-4-6", "acc_agree": 0.963855421686747, "acc_split": 0.6568627450980392, "n_agree": 498, "n_split": 102}
+{"condition": "goemotions/gratitude", "emotion": "gratitude", "model": "gpt-5.4-mini", "acc_agree": 0.9738955823293173, "acc_split": 0.5882352941176471, "n_agree": 498, "n_split": 102}
+{"condition": "goemotions/gratitude", "emotion": "gratitude", "model": "gpt-5.4-nano", "acc_agree": 0.9678714859437751, "acc_split": 0.5882352941176471, "n_agree": 498, "n_split": 102}
+{"condition": "goemotions/gratitude", "emotion": "gratitude", "model": "gpt-5.5", "acc_agree": 0.9759036144578314, "acc_split": 0.6372549019607843, "n_agree": 498, "n_split": 102}
+{"condition": "goemotions/grief", "emotion": "grief", "model": "claude-haiku-4-5", "acc_agree": 0.9886148007590133, "acc_split": 0.4931506849315068, "n_agree": 527, "n_split": 73}
+{"condition": "goemotions/grief", "emotion": "grief", "model": "claude-opus-4-8", "acc_agree": 0.9885931558935361, "acc_split": 0.2328767123287671, "n_agree": 526, "n_split": 73}
+{"condition": "goemotions/grief", "emotion": "grief", "model": "claude-sonnet-4-6", "acc_agree": 0.9848197343453511, "acc_split": 0.410958904109589, "n_agree": 527, "n_split": 73}
+{"condition": "goemotions/grief", "emotion": "grief", "model": "gpt-5.4-mini", "acc_agree": 0.9886148007590133, "acc_split": 0.3424657534246575, "n_agree": 527, "n_split": 73}
+{"condition": "goemotions/grief", "emotion": "grief", "model": "gpt-5.4-nano", "acc_agree": 0.9772296015180265, "acc_split": 0.726027397260274, "n_agree": 527, "n_split": 73}
+{"condition": "goemotions/grief", "emotion": "grief", "model": "gpt-5.5", "acc_agree": 0.9886148007590133, "acc_split": 0.4794520547945205, "n_agree": 527, "n_split": 73}

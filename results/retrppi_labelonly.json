@@ -1,0 +1,162 @@
+[
+ {
+  "condition": "civil_comments/toxic",
+  "B": 64,
+  "true_prec": 0.109375,
+  "n_pos": 7,
+  "labelonly_cov": 1.0,
+  "labelonly_width": 0.07770833333333334,
+  "budget_coupled_cov": 1.0,
+  "budget_coupled_width": 0.2644134776082699
+ },
+ {
+  "condition": "civil_comments/toxic",
+  "B": 128,
+  "true_prec": 0.140625,
+  "n_pos": 18,
+  "labelonly_cov": 0.9833333333333333,
+  "labelonly_width": 0.15515625,
+  "budget_coupled_cov": 0.9966666666666667,
+  "budget_coupled_width": 0.2759644162369468
+ },
+ {
+  "condition": "civil_comments/toxic",
+  "B": 256,
+  "true_prec": 0.1953125,
+  "n_pos": 50,
+  "labelonly_cov": 0.9833333333333333,
+  "labelonly_width": 0.20813802083333333,
+  "budget_coupled_cov": 0.99,
+  "budget_coupled_width": 0.29984775388625884
+ },
+ {
+  "condition": "civil_comments/toxic",
+  "B": 512,
+  "true_prec": 0.208984375,
+  "n_pos": 107,
+  "labelonly_cov": 0.9666666666666667,
+  "labelonly_width": 0.22446614583333332,
+  "budget_coupled_cov": 0.9633333333333334,
+  "budget_coupled_width": 0.2904906045306505
+ },
+ {
+  "condition": "civil_comments/threat",
+  "B": 64,
+  "true_prec": 0.0,
+  "n_pos": 0,
+  "labelonly_cov": 1.0,
+  "labelonly_width": 0.03125,
+  "budget_coupled_cov": 1.0,
+  "budget_coupled_width": 0.1452402782140897
+ },
+ {
+  "condition": "civil_comments/threat",
+  "B": 128,
+  "true_prec": 0.0078125,
+  "n_pos": 1,
+  "labelonly_cov": 1.0,
+  "labelonly_width": 0.06390625,
+  "budget_coupled_cov": 0.99,
+  "budget_coupled_width": 0.12691936641001691
+ },
+ {
+  "condition": "civil_comments/threat",
+  "B": 256,
+  "true_prec": 0.0078125,
+  "n_pos": 2,
+  "labelonly_cov": 1.0,
+  "labelonly_width": 0.07486979166666667,
+  "budget_coupled_cov": 0.97,
+  "budget_coupled_width": 0.10823055241176623
+ },
+ {
+  "condition": "civil_comments/threat",
+  "B": 512,
+  "true_prec": 0.01171875,
+  "n_pos": 6,
+  "labelonly_cov": 0.9866666666666667,
+  "labelonly_width": 0.08458333333333333,
+  "budget_coupled_cov": 0.9366666666666666,
+  "budget_coupled_width": 0.10044594928487327
+ },
+ {
+  "condition": "goemotions/grief",
+  "B": 64,
+  "true_prec": 0.25,
+  "n_pos": 16,
+  "labelonly_cov": 0.97,
+  "labelonly_width": 0.11286458333333334,
+  "budget_coupled_cov": 1.0,
+  "budget_coupled_width": 0.3094820867325566
+ },
+ {
+  "condition": "goemotions/grief",
+  "B": 128,
+  "true_prec": 0.1484375,
+  "n_pos": 19,
+  "labelonly_cov": 0.95,
+  "labelonly_width": 0.15828125,
+  "budget_coupled_cov": 0.9866666666666667,
+  "budget_coupled_width": 0.2725684136994776
+ },
+ {
+  "condition": "goemotions/grief",
+  "B": 256,
+  "true_prec": 0.09375,
+  "n_pos": 24,
+  "labelonly_cov": 0.97,
+  "labelonly_width": 0.15634114583333333,
+  "budget_coupled_cov": 1.0,
+  "budget_coupled_width": 0.22969134438594357
+ },
+ {
+  "condition": "goemotions/grief",
+  "B": 512,
+  "true_prec": 0.064453125,
+  "n_pos": 33,
+  "labelonly_cov": 1.0,
+  "labelonly_width": 0.14559895833333333,
+  "budget_coupled_cov": 0.9766666666666667,
+  "budget_coupled_width": 0.21542269955588841
+ },
+ {
+  "condition": "amazon/dissatisfied",
+  "B": 64,
+  "true_prec": 0.90625,
+  "n_pos": 58,
+  "labelonly_cov": 0.99,
+  "labelonly_width": 0.071875,
+  "budget_coupled_cov": 0.9966666666666667,
+  "budget_coupled_width": 0.16159189738050422
+ },
+ {
+  "condition": "amazon/dissatisfied",
+  "B": 128,
+  "true_prec": 0.90625,
+  "n_pos": 116,
+  "labelonly_cov": 0.9466666666666667,
+  "labelonly_width": 0.13268229166666667,
+  "budget_coupled_cov": 0.9633333333333334,
+  "budget_coupled_width": 0.15638140030833877
+ },
+ {
+  "condition": "amazon/dissatisfied",
+  "B": 256,
+  "true_prec": 0.8984375,
+  "n_pos": 230,
+  "labelonly_cov": 0.9766666666666667,
+  "labelonly_width": 0.1646875,
+  "budget_coupled_cov": 0.9166666666666666,
+  "budget_coupled_width": 0.16629279493119395
+ },
+ {
+  "condition": "amazon/dissatisfied",
+  "B": 512,
+  "true_prec": 0.91796875,
+  "n_pos": 470,
+  "labelonly_cov": 0.9733333333333334,
+  "labelonly_width": 0.15883463541666668,
+  "budget_coupled_cov": 0.92,
+  "budget_coupled_width": 0.14377926464879826
+ }
+]
